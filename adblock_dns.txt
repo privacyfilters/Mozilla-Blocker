@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 24 November 2026 00:08:08 UTC
-! Version: 4.99.61
+! Last modified: 01 December 2026 13:17:24 UTC
+! Version: 4.99.62
 ! Syntax: Adblock
-! Number of entries: 1178
+! Number of entries: 1210
 !
 !!!! Potential Urls to Allow for Extensions, Extenstion Updates & Account to work
 @@||addons.basilisk-browser.org^
@@ -38,15 +38,18 @@
 ||ab.addons.mozilla.org^$important
 ||absoluteg.addons.mozilla.org^$important
 ||accessoriesm.addons.mozilla.org^$important
+||acme.addons.mozilla.org^$important
 ||actionse.addons.mozilla.org^$important
 ||activitylogm.addons.mozilla.org^$important
 ||ad1e.addons.mozilla.org^$important
 ||add7.addons.mozilla.org^$important
+||admindevg.addons.mozilla.org^$important
 ||administrator.addons.mozilla.org^$important
 ||aec.addons.mozilla.org^$important
 ||aff.addons.mozilla.org^$important
 ||ag-kopf-moertzs.addons.mozilla.org^$important
 ||agileseasonm.addons.mozilla.org^$important
+||agri.addons.mozilla.org^$important
 ||airflow.addons.mozilla.org^$important
 ||airwavee.addons.mozilla.org^$important
 ||alertere.addons.mozilla.org^$important
@@ -56,8 +59,10 @@
 ||amateure.addons.mozilla.org^$important
 ||amazon-web-services.addons.mozilla.org^$important
 ||amazonkag.addons.mozilla.org^$important
+||android-databinding.addons.mozilla.org^$important
 ||android-gif-example.addons.mozilla.org^$important
 ||android-guidess.addons.mozilla.org^$important
+||angular-cached-resourcee.addons.mozilla.org^$important
 ||angular-l10no.addons.mozilla.org^$important
 ||animalse.addons.mozilla.org^$important
 ||ann.addons.mozilla.org^$important
@@ -68,6 +73,7 @@
 ||apc2.addons.mozilla.org^$important
 ||api-mockerk.addons.mozilla.org^$important
 ||apk9.addons.mozilla.org^$important
+||apl.addons.mozilla.org^$important
 ||apollo-phoenix-websocketg.addons.mozilla.org^$important
 ||apollo-storybook-decoratork.addons.mozilla.org^$important
 ||apostrophek.addons.mozilla.org^$important
@@ -81,6 +87,7 @@
 ||asp2.addons.mozilla.org^$important
 ||ata.addons.mozilla.org^$important
 ||athena.addons.mozilla.org^$important
+||atlassian5.addons.mozilla.org^$important
 ||ats.addons.mozilla.org^$important
 ||auctionk.addons.mozilla.org^$important
 ||austriae.addons.mozilla.org^$important
@@ -111,9 +118,11 @@
 ||beaverandfairiesw.addons.mozilla.org^$important
 ||beetboxe.addons.mozilla.org^$important
 ||belaruse.addons.mozilla.org^$important
+||bem.addons.mozilla.org^$important
 ||benz.addons.mozilla.org^$important
 ||bg.addons.mozilla.org^$important
 ||bitcoin-wallets.addons.mozilla.org^$important
+||blackboardk.addons.mozilla.org^$important
 ||blacklisti.addons.mozilla.org^$important
 ||blockchain-clis.addons.mozilla.org^$important
 ||blockchain-stuffw.addons.mozilla.org^$important
@@ -125,6 +134,7 @@
 ||blogi.erictreacy.github.io.addons.mozilla.org^$important
 ||bluemixe.addons.mozilla.org^$important
 ||bluesocketk.addons.mozilla.org^$important
+||bmxs.addons.mozilla.org^$important
 ||bootstrap-datepicker.addons.mozilla.org^$important
 ||bordeauxg.addons.mozilla.org^$important
 ||bro.addons.mozilla.org^$important
@@ -135,9 +145,11 @@
 ||bugz.addons.mozilla.org^$important
 ||builder.addons.mozilla.org^$important
 ||builderu.addons.mozilla.org^$important
+||bull.addons.mozilla.org^$important
 ||cameraviewk.addons.mozilla.org^$important
 ||canary.addons.mozilla.org^$important
 ||cardano-slk.addons.mozilla.org^$important
+||cardanoe.addons.mozilla.org^$important
 ||cassandra-example-using-railsq.addons.mozilla.org^$important
 ||castle.addons.mozilla.org^$important
 ||catchupe.addons.mozilla.org^$important
@@ -161,17 +173,22 @@
 ||clementinek.addons.mozilla.org^$important
 ||client-side-validationse.addons.mozilla.org^$important
 ||cloudboostk.addons.mozilla.org^$important
+||cloudcmdg.addons.mozilla.org^$important
 ||cloudformations.addons.mozilla.org^$important
 ||cloudproberm.addons.mozilla.org^$important
 ||cloudreaderm.addons.mozilla.org^$important
 ||cnn9.addons.mozilla.org^$important
 ||cockroachdb.addons.mozilla.org^$important
 ||code.addons.mozilla.org^$important
+||codebox-npmm.addons.mozilla.org^$important
+||codemirrork.addons.mozilla.org^$important
 ||codetele.addons.mozilla.org^$important
 ||collectionkit.addons.mozilla.org^$important
 ||comfortablem.addons.mozilla.org^$important
+||commandlinem.addons.mozilla.org^$important
 ||commerceqlk.addons.mozilla.org^$important
 ||commit-commentsu.addons.mozilla.org^$important
+||compile-timeo.addons.mozilla.org^$important
 ||component-libraryy.addons.mozilla.org^$important
 ||compressg.addons.mozilla.org^$important
 ||compute-1i.addons.mozilla.org^$important
@@ -198,6 +215,7 @@
 ||dagger2e.addons.mozilla.org^$important
 ||dat8.addons.mozilla.org^$important
 ||datasete.addons.mozilla.org^$important
+||datomice.addons.mozilla.org^$important
 ||daytonae.addons.mozilla.org^$important
 ||dear-imguik.addons.mozilla.org^$important
 ||debuggingi.addons.mozilla.org^$important
@@ -218,11 +236,13 @@
 ||discovery.addons.mozilla.org^$important
 ||discovery.addons.thunderbird.net^$important
 ||discoverya.addons.mozilla.org^$important
+||diz.addons.mozilla.org^$important
 ||django-cacheopsu.addons.mozilla.org^$important
 ||django-rosettas.addons.mozilla.org^$important
 ||dns0.addons.mozilla.org^$important
 ||dockbix-xxl.addons.mozilla.org^$important
 ||dockbixe.addons.mozilla.org^$important
+||dockdashg.addons.mozilla.org^$important
 ||docker-in-aws-lambda.addons.mozilla.org^$important
 ||dockpromg.addons.mozilla.org^$important
 ||documentation-tool.addons.mozilla.org^$important
@@ -246,6 +266,7 @@
 ||efi.addons.mozilla.org^$important
 ||elektrae.addons.mozilla.org^$important
 ||emc.addons.mozilla.org^$important
+||env.addons.mozilla.org^$important
 ||eos.addons.mozilla.org^$important
 ||epg.addons.mozilla.org^$important
 ||erictreacy.github.io.addons.mozilla.org^$important
@@ -257,6 +278,7 @@
 ||fde.addons.mozilla.org^$important
 ||fdk.addons.mozilla.org^$important
 ||ffmpeg-androids.addons.mozilla.org^$important
+||fhg2.addons.mozilla.org^$important
 ||file-sharingo.addons.mozilla.org^$important
 ||flightsimi.addons.mozilla.org^$important
 ||forum.addons.mozilla.org^$important
@@ -265,12 +287,15 @@
 ||freegeoipi.addons.mozilla.org^$important
 ||frontdesks.addons.mozilla.org^$important
 ||fst.addons.mozilla.org^$important
+||fwsm.addons.mozilla.org^$important
 ||gae-initg.addons.mozilla.org^$important
 ||game-devg.addons.mozilla.org^$important
 ||game-jamg.addons.mozilla.org^$important
 ||garfieldg.addons.mozilla.org^$important
 ||gas.addons.mozilla.org^$important
+||gfx.addons.mozilla.org^$important
 ||ghc.addons.mozilla.org^$important
+||gif.addons.mozilla.org^$important
 ||gifski-appk.addons.mozilla.org^$important
 ||giropops-monitoring.addons.mozilla.org^$important
 ||git-addonsk.addons.mozilla.org^$important
@@ -292,6 +317,7 @@
 ||google-apik.addons.mozilla.org^$important
 ||goss.addons.mozilla.org^$important
 ||goto.addons.mozilla.org^$important
+||gpu-computingq.addons.mozilla.org^$important
 ||graph-databases.addons.mozilla.org^$important
 ||graphicsrendererw.addons.mozilla.org^$important
 ||graphite-stack-ansible-vagrants.addons.mozilla.org^$important
@@ -312,9 +338,11 @@
 ||hass.addons.mozilla.org^$important
 ||haxor-newsk.addons.mozilla.org^$important
 ||health-center-client.addons.mozilla.org^$important
+||heap.addons.mozilla.org^$important
 ||heimdallm.addons.mozilla.org^$important
 ||highwaye.addons.mozilla.org^$important
 ||hokbygget-gwo.addons.mozilla.org^$important
+||homebrew-pothosu.addons.mozilla.org^$important
 ||internal-apis.addons.mozilla.org^$important
 ||nli.add-ons.mozilla.com^$important
 ||npmrepo.addons.mozilla.org^$important
@@ -1003,6 +1031,7 @@
 ||clerk.waterfox.net^
 ||commento.waterfox.net^
 ||commentos.waterfox.net^
+||coolify.floorp.app^
 ||debe.eu.librewolf.net^
 ||debiang.librewolf.net^
 ||detectportal.palemoon.org^
@@ -1020,10 +1049,12 @@
 ||ja.floorp.app^
 ||kho.librewolf.net^
 ||komodo.librewolf.net^
+||litellm.floorp.app^
 ||mail.basilisk-browser.org^
 ||matomo.waterfox.net^
 ||mjolnir.librewolf.net^
 ||nextcloud.floorp.app^
+||nodered.floorp.app^
 ||ns1.librewolf.net^
 ||ns1.palemoon.org^
 ||ns2.librewolf.net^
@@ -1031,6 +1062,7 @@
 ||outbound.palemoon.org^
 ||pmsync.palemoon.org^
 ||pmsync7.palemoon.org^
+||ppa-r2.floorp.app^
 ||private-cdn.zen-browser.app^
 ||releases.librewolf.net^
 ||remark.waterfox.net^

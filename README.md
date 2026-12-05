@@ -6,8 +6,8 @@ Mozilla Blocker is a set of filters that block everything from Mozilla including
 
 There are two versions, depending on whether you still want to install add-ons:
 
-* 🟢 **[Regular](#filter-regular)**: blocks everything from Mozilla, but still lets Firefox forks install and update add-ons from the Mozilla extension store
-* 🔴 **[No Mozilla](#filter-no-mozilla)**: blanket blocks everything from Mozilla, add-ons included. Not recommended for regular users
+* 🟢 **[Regular](#filter-regular)**: blocks everything from Mozilla, but still lets Firefox forks install and update add-ons from the Mozilla extension store.
+* 🔴 **[No Mozilla](#filter-no-mozilla)**: blanket blocks everything from Mozilla, add-ons included. This will compromise the security of Mozilla products. Not recommended for regular users.
 
 ---
 
@@ -29,48 +29,44 @@ There are two versions, depending on whether you still want to install add-ons:
 
 These filters only make sense with **system-wide ad-blockers, DNS sinkholes, and hosts-based blocking**. Browser extensions can't do the job here, since the point is to stop Mozilla connections before they leave your network or device.
 
-> ## ⚠️ General Tradeoff and Security Warning
+> ## ⚠️ Tradeoffs and Security Warning
 >
-> This list blocks Mozilla connections. The **regular** version leaves a few
-> Mozilla hosts unblocked, because blocking them breaks the browser's own
-> security instead of Mozilla's tracking:
+> This list blocks Mozilla connections, but not all of them are safe to block.
+> Some Mozilla hosts power Firefox's own security features, so blocking them
+> weakens your browser instead of just cutting off Mozilla's telemetry.
 >
-> - **Certificate revocation** (CRLite and OneCRL). Firefox checks if a site's
->   certificate was revoked. Block the delivery hosts and it can't update that
->   database, so a revoked certificate may still be accepted.
-> - **The add-on blocklist.** The list that disables a malicious or
->   compromised extension.
-> - **Tracking-protection lists.** The blocklists Enhanced Tracking
->   Protection uses.
-> - **DNS over HTTPS.** Firefox's encrypted DNS resolver.
-> - **The Cisco OpenH264 codec.** Firefox downloads it at runtime for H.264
->   video (YouTube, video calls).
+> The **Regular** version leaves these hosts unblocked on purpose:
 >
-> The **No Mozilla** version blocks the first four — revocation, the add-on
-> blocklist, tracking protection and DoH. That is the point of it, and it is
-> why it is not safe for daily use. Mozilla's actual data collection is only a
-> small part of what gets blocked. The OpenH264 codec stays unblocked in both
-> versions, since blocking it breaks video playback, not security.
+> - **Certificate revocation (CRLite and OneCRL):** Firefox uses these to check
+>   whether a site's certificate has been revoked. If the update hosts are
+>   blocked, a revoked certificate may still be accepted.
+> - **Add-on blocklist:** Disables malicious or compromised extensions.
+> - **Tracking-protection lists:** The blocklists behind Enhanced Tracking
+>   Protection.
+> - **DNS over HTTPS:** Firefox's encrypted DNS resolver.
+> - **Cisco OpenH264 codec:** Downloaded at runtime for H.264 video (YouTube,
+>   video calls).
 >
-> The regular version is the safer default. The exact allow list is in
-> `whitelist_domains.txt`.
+> **Recommendation:** For normal use, choose the **Regular** version. It removes
+> Mozilla's data collection without sacrificing security.
 >
-> > ### 🚨 Caution: the No Mozilla version is not safe
-> >
-> > The No Mozilla filter blocks the security hosts that Firefox, Thunderbird
-> > and their forks rely on. That means:
-> >
-> > - **No certificate revocation.** A revoked or stolen certificate may still
-> >   be accepted, so a hijacked site can look legitimate.
-> > - **No add-on blocklist.** A malicious extension won't be flagged or
-> >   disabled.
-> > - **No tracking protection.** Enhanced Tracking Protection loses its lists.
-> > - **No DNS over HTTPS.** Encrypted DNS falls back to the system resolver.
-> >
-> > This applies to Firefox and its forks, and to Thunderbird and its forks.
-> > Use the No Mozilla version only on a machine you don't depend on, or don't
-> > use it. If you just want Mozilla's data collection gone, the regular
-> > version already does that without giving up security.
+> ---
+>
+> ## 🚨 Caution: The No Mozilla Version Is Not Safe
+>
+> The **No Mozilla** version blocks the security hosts that Firefox,
+> Thunderbird, and their forks depend on. As a result:
+>
+> - **No certificate revocation:** A revoked or stolen certificate may still be
+>   accepted, so a hijacked site can look legitimate.
+> - **No add-on blocklist:** Malicious extensions won't be flagged or disabled.
+> - **No tracking protection:** Enhanced Tracking Protection loses its lists.
+> - **No DNS over HTTPS:** Encrypted DNS falls back to the system resolver.
+>
+> Only use this version if you want to blacklist Mozilla from your network
+> completely, and only on a machine where you don't depend on Mozilla products
+> or their forks. If you just want to stop Mozilla's data collection, use the
+> **Regular** version instead.
 
 ---
 

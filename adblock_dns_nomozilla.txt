@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns_nomozilla.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 05 December 2026 02:40:14 UTC
-! Version: 4.99.82
+! Last modified: 05 December 2026 04:11:19 UTC
+! Version: 4.99.83
 ! Syntax: Adblock
-! Number of entries: 683
+! Number of entries: 675
 !
 !!!! Security-critical hosts (blocked in nomozilla) !!!!
 ||firefox.settings.services.mozilla.com.edgesuite.net^
@@ -143,12 +143,6 @@
 ||firefox.jp^
 ||firefox.map.fastly.net^
 ||firefox.net*^
-||firefox.org^
-||firefox.org.au^
-||firefox.org.br^
-||firefox.org.nz^
-||firefox.org.uk^
-||firefox.org.za^
 ||firefox.pl^
 ||firefox.private.network^
 ||firefox.pt^
@@ -307,7 +301,6 @@
 ||mozillaevents.org^
 ||mozillafactory.org^
 ||mozillafestival.org^
-||mozillafirefox.org^
 ||mozillafoundation.com^
 ||mozillafoundation.eu^
 ||mozillafoundation.jp^
@@ -416,7 +409,6 @@
 ||pocket-tracking.com^
 ||pocket-userdata.com^
 ||pocket.co^
-||pocket.com^
 ||pocketapp.com^
 ||pocketbackend.com^
 ||pocketbackend.net^

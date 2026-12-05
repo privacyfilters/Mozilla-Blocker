@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/dnsmasq.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 02:40:14 UTC
-# Version: 4.99.82
+# Last modified: 05 December 2026 04:11:19 UTC
+# Version: 4.99.83
 # Syntax: DNSMasq
-# Number of entries: 717
+# Number of entries: 709
 #
 # # Mozilla Addons
 server=/addons.mozilla.org/
@@ -126,12 +126,6 @@ local=/firefox.it/
 local=/firefox.jp/
 local=/firefox.map.fastly.net/
 local=/firefox.net/
-local=/firefox.org/
-local=/firefox.org.au/
-local=/firefox.org.br/
-local=/firefox.org.nz/
-local=/firefox.org.uk/
-local=/firefox.org.za/
 local=/firefox.pl/
 local=/firefox.private.network/
 local=/firefox.pt/
@@ -290,7 +284,6 @@ local=/mozillaevents.net/
 local=/mozillaevents.org/
 local=/mozillafactory.org/
 local=/mozillafestival.org/
-local=/mozillafirefox.org/
 local=/mozillafoundation.com/
 local=/mozillafoundation.eu/
 local=/mozillafoundation.jp/
@@ -399,7 +392,6 @@ local=/pocket-suggest.com/
 local=/pocket-tracking.com/
 local=/pocket-userdata.com/
 local=/pocket.co/
-local=/pocket.com/
 local=/pocketapp.com/
 local=/pocketbackend.com/
 local=/pocketbackend.net/

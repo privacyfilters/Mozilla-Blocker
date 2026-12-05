@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 02:40:14 UTC
-# Version: 4.99.82
+# Last modified: 05 December 2026 04:11:19 UTC
+# Version: 4.99.83
 # Syntax: domains (including possible subdomains)
-# Number of entries: 22130
+# Number of entries: 22092
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 addons.mozilla.org
@@ -1019,7 +1019,6 @@ accounts.firefox.es
 accounts.firefox.fr
 accounts.firefox.it
 accounts.firefox.jp
-accounts.firefox.org
 accounts.firefox.pl
 accounts.firefox.ru
 accounts.firefox.tw
@@ -1113,12 +1112,10 @@ addons-staging.mozilla.org
 addons-us.mozilla.org
 addons.build.mozilla.org
 addons.firefox.com
-addons.firefox.org
 addons.mozilla.com
 addons.services.mozilla.com
 addons.update.mozilla.org
 addons9.firefox.com
-addons9.firefox.org
 addonsm.mozilla.com
 addonss.acelb.sj.mozilla.com
 addressbooka.generic-zlb.sj.mozilla.com
@@ -1659,7 +1656,6 @@ api.normandy.mozilla.org
 api.orbit.mozilla.org
 api.payments.firefox.com
 api.planet.mozilla.org
-api.pocket.com
 api.prod.sso.mozilla.com
 api.profiler.firefox.com
 api.pub.build.mozilla.org
@@ -1712,7 +1708,6 @@ app-storec.nightly.mozilla.org
 app.build.mozilla.org
 app.getpocket.com
 app.mozilla.com
-app.pocket.com
 app1999o.mozilla.com
 app3.build.mozilla.org
 app9.intro.build.mozilla.org
@@ -5969,12 +5964,6 @@ firefox.map.fastly.net
 firefox.mozgcp.net
 firefox.mozilla.com
 firefox.net
-firefox.org
-firefox.org.au
-firefox.org.br
-firefox.org.nz
-firefox.org.uk
-firefox.org.za
 firefox.pl
 firefox.private.network
 firefox.pt
@@ -7833,7 +7822,6 @@ mail.firefox.co.uk
 mail.firefox.com
 mail.firefox.de
 mail.firefox.es
-mail.firefox.org
 mail.firefox.ru
 mail.lists.thunderbird.net
 mail.maven.mozilla.org
@@ -7841,7 +7829,6 @@ mail.mozilla.ai
 mail.mozilla.com
 mail.mozilla.org
 mail.planet.mozilla.org
-mail.pocket.com
 mail.thunderbird.net
 mail.thunderbird.top
 mail1.mozilla.org
@@ -7875,7 +7862,6 @@ marketing-private.mozillaorgconfidential.security-group.attachments.bugzilla.moz
 marketplace.cdn.firefox.com.cn
 marketplace.firefox.com
 marketplace.firefox.com.cn
-marketplace.firefox.org
 marketplace.mozilla.org
 maskrcnn.mozilla.org
 master-supporto.acelb.sj.mozilla.com
@@ -8232,7 +8218,6 @@ mozillaevents.net
 mozillaevents.org
 mozillafactory.org
 mozillafestival.org
-mozillafirefox.org
 mozillafoundation.com
 mozillafoundation.eu
 mozillafoundation.jp
@@ -8357,7 +8342,6 @@ mx1i.scl3.mozilla.com
 mx2.corp.phx1.mozilla.com
 mx2.mail.corp.phx1.mozilla.com
 mx2.mail.scl3.mozilla.com
-mx2.pocket.com
 mx2.scl3.mozilla.com
 mx2i.mail.corp.phx1.mozilla.com
 mx2i.scl3.mozilla.com
@@ -8365,7 +8349,6 @@ mxa.thunderbird.net
 mxr-test.konigsberg.mozilla.org
 mxr.mozilla.org
 my.firefox.ru
-my.pocket.com
 my2chmatome.mozilla.com
 myblogwhat.mozilla.com
 mycars.mozilla.com
@@ -8482,7 +8465,6 @@ nfnet.mozilla.org
 ng069f0j6c442lkavmp130bjiiagbbj3.mozilla.org
 ngraf0q31iocudgjqme4n1qclnrpt2jc.mozilla.org
 ni6docce7638lsrh3aal0ta38425mk49.mozilla.org
-nightly.firefox.org
 nightly.maven.mozilla.org
 nightly.mozilla.org
 nimbus-api.mozilla.org
@@ -8559,10 +8541,8 @@ ns.mozilla.com
 ns03.geo.mozilla.com
 ns1-zlbg.vips.scl3.mozilla.com
 ns1.mozilla.com
-ns1.pocket.com
 ns1s.geo.mozilla.com
 ns2.firefox.ru
-ns2.pocket.com
 ns2a5.pubdmz.phx1.mozilla.com
 ns54m6hgq0d1dk8i2apg3is241ak3iql.mozilla.org
 nslb01k.sj.mozilla.com
@@ -9213,7 +9193,6 @@ pocket-ai.com
 pocket-ai.mozilla.com
 pocket-analytics.com
 pocket-client.getpocket.dev
-pocket-client.pocket.com
 pocket-content.com
 pocket-discovery.com
 pocket-events.com
@@ -9236,7 +9215,6 @@ pocket-userdata.com
 pocket.api.firefox.com
 pocket.bedrock.nonprod.webservices.mozgcp.net
 pocket.co
-pocket.com
 pocket.moz.works
 pocket.mozilla.com
 pocket.services.mozilla.com
@@ -9259,7 +9237,6 @@ pool.build.mozilla.org
 popcornjs.org
 portal1.mdc1.mozilla.com
 portland.moz.works
-power.pocket.com
 powershell.mozilla.org
 ppo.mozilla.org
 ppp.mozilla.com
@@ -10236,7 +10213,6 @@ smartfonemedia.mozilla.com
 smoke-hubs.mozilla.com
 smoke.mozilla.com
 smol.mozilla.ai
-sms.pocket.com
 smtp.getpocket.com
 smtp.mozilla.com
 smtp.mozilla.org
@@ -11843,7 +11819,6 @@ vpn.firefox.com
 vpn.fpn.firefox.com
 vpn.mozilla.com
 vpn.mozilla.org
-vpn.pocket.com
 vpn.sfo1.mozilla.com
 vpn1.moz.works
 vpn1.pubcorp.scl3.mozilla.com
@@ -11969,7 +11944,6 @@ watchdog-proxyk.services.mozilla.com
 watchos.mozilla.org
 wav2vec.mozilla.org
 wd.getpocket.com
-wd.pocket.com
 wd9.getpocket.com
 wde.mozilla.org
 wde1.corpdmz.mdc1.mozilla.com
@@ -12037,7 +12011,6 @@ webk.sso-dashboard-dev.infra.iam.mozilla.com
 webmail.e.mozilla.org
 webmail.firefox.es
 webmail.lists.thunderbird.net
-webmail.pocket.com
 webmailq.lists.thunderbird.net
 webmails.firefox.es
 webnev.mozilla.org
@@ -12238,7 +12211,6 @@ www.acme.getpocket.dev
 www.acorn.firefox.com
 www.addons-reviewer-guide.thunderbird.net
 www.addons-stage.thunderbird.net
-www.addons.firefox.org
 www.admin-api.getpocket.com
 www.admin-api.getpocket.dev
 www.admin-stage.basket.moz.works
@@ -12255,7 +12227,6 @@ www.api.dotcom-gateway-stage.getpocket.com
 www.api.fakespot.com
 www.api.getpocket.com
 www.api.lando.services.mozilla.com
-www.api.pocket.com
 www.api.profiler.firefox.com
 www.app.getpocket.com
 www.artemb.getpocket.dev
@@ -12410,7 +12381,6 @@ www.firefox.es
 www.firefox.fr
 www.firefox.it
 www.firefox.jp
-www.firefox.org
 www.firefox.pl
 www.firefox.ru
 www.firefox.tw
@@ -12486,12 +12456,10 @@ www.login1.corpdmz.mdc1.mozilla.com
 www.lumigator.mozilla.ai
 www.m.input.mozilla.com
 www.mail.firefox.es
-www.mail.firefox.org
 www.mail.mozilla.org
 www.mail.thunderbird.net
 www.mail.thunderbird.top
 www.marketplace.firefox.com
-www.marketplace.firefox.org
 www.mdn.dev
 www.media.taskcluster.net
 www.meet.thunderbird.net
@@ -12533,15 +12501,12 @@ www.new.firefox.es
 www.new.thunderbird.net
 www.news.fakespot.com
 www.nextcloud.thunderbird.net
-www.nightly.firefox.org
 www.nightly.mozilla.org
 www.nl.www.mozilla.com
 www.nlp.api.fakespot.com
 www.normandy.services.mozilla.com
 www.notifications-stage.thunderbird.net
 www.notifications.thunderbird.net
-www.ns1.pocket.com
-www.ns2.pocket.com
 www.nucleus-dev.frankfurt.moz.works
 www.nucleus-stage.frankfurt.moz.works
 www.nucleus.dev.fr.moz.works
@@ -12565,8 +12530,6 @@ www.pe.fakespot.com
 www.pfm.getpocket.dev
 www.photon.design.firefox.com
 www.pocket-client.getpocket.dev
-www.pocket-client.pocket.com
-www.pocket.com
 www.pocket.moz.works
 www.premium.firefox.com
 www.private-gpt.getpocket.dev
@@ -12607,7 +12570,6 @@ www.sendgrid-data.getpocket.dev
 www.shareablelistsapi.getpocket.dev
 www.shared-snowplow-consumer.getpocket.dev
 www.shares-api.getpocket.dev
-www.sms.pocket.com
 www.smtp1.stage.mail.mdc1.mozilla.com
 www.snippets-admin.moz.works
 www.snippets-admin.us-west.moz.works

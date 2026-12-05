@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts_nomozilla
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 02:40:14 UTC
-# Version: 4.99.82
+# Last modified: 05 December 2026 04:11:19 UTC
+# Version: 4.99.83
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 22128
+# Number of entries: 22090
 #
 # Not blocked: External urls that are used by other services
 # H264 codec from cisco
@@ -1021,7 +1021,6 @@
 0.0.0.0 accounts.firefox.fr
 0.0.0.0 accounts.firefox.it
 0.0.0.0 accounts.firefox.jp
-0.0.0.0 accounts.firefox.org
 0.0.0.0 accounts.firefox.pl
 0.0.0.0 accounts.firefox.ru
 0.0.0.0 accounts.firefox.tw
@@ -1115,12 +1114,10 @@
 0.0.0.0 addons-us.mozilla.org
 0.0.0.0 addons.build.mozilla.org
 0.0.0.0 addons.firefox.com
-0.0.0.0 addons.firefox.org
 0.0.0.0 addons.mozilla.com
 0.0.0.0 addons.services.mozilla.com
 0.0.0.0 addons.update.mozilla.org
 0.0.0.0 addons9.firefox.com
-0.0.0.0 addons9.firefox.org
 0.0.0.0 addonsm.mozilla.com
 0.0.0.0 addonss.acelb.sj.mozilla.com
 0.0.0.0 addressbooka.generic-zlb.sj.mozilla.com
@@ -1661,7 +1658,6 @@
 0.0.0.0 api.orbit.mozilla.org
 0.0.0.0 api.payments.firefox.com
 0.0.0.0 api.planet.mozilla.org
-0.0.0.0 api.pocket.com
 0.0.0.0 api.prod.sso.mozilla.com
 0.0.0.0 api.profiler.firefox.com
 0.0.0.0 api.pub.build.mozilla.org
@@ -1714,7 +1710,6 @@
 0.0.0.0 app.build.mozilla.org
 0.0.0.0 app.getpocket.com
 0.0.0.0 app.mozilla.com
-0.0.0.0 app.pocket.com
 0.0.0.0 app1999o.mozilla.com
 0.0.0.0 app3.build.mozilla.org
 0.0.0.0 app9.intro.build.mozilla.org
@@ -5971,12 +5966,6 @@
 0.0.0.0 firefox.mozgcp.net
 0.0.0.0 firefox.mozilla.com
 0.0.0.0 firefox.net
-0.0.0.0 firefox.org
-0.0.0.0 firefox.org.au
-0.0.0.0 firefox.org.br
-0.0.0.0 firefox.org.nz
-0.0.0.0 firefox.org.uk
-0.0.0.0 firefox.org.za
 0.0.0.0 firefox.pl
 0.0.0.0 firefox.private.network
 0.0.0.0 firefox.pt
@@ -7835,7 +7824,6 @@
 0.0.0.0 mail.firefox.com
 0.0.0.0 mail.firefox.de
 0.0.0.0 mail.firefox.es
-0.0.0.0 mail.firefox.org
 0.0.0.0 mail.firefox.ru
 0.0.0.0 mail.lists.thunderbird.net
 0.0.0.0 mail.maven.mozilla.org
@@ -7843,7 +7831,6 @@
 0.0.0.0 mail.mozilla.com
 0.0.0.0 mail.mozilla.org
 0.0.0.0 mail.planet.mozilla.org
-0.0.0.0 mail.pocket.com
 0.0.0.0 mail.thunderbird.net
 0.0.0.0 mail.thunderbird.top
 0.0.0.0 mail1.mozilla.org
@@ -7877,7 +7864,6 @@
 0.0.0.0 marketplace.cdn.firefox.com.cn
 0.0.0.0 marketplace.firefox.com
 0.0.0.0 marketplace.firefox.com.cn
-0.0.0.0 marketplace.firefox.org
 0.0.0.0 marketplace.mozilla.org
 0.0.0.0 maskrcnn.mozilla.org
 0.0.0.0 master-supporto.acelb.sj.mozilla.com
@@ -8234,7 +8220,6 @@
 0.0.0.0 mozillaevents.org
 0.0.0.0 mozillafactory.org
 0.0.0.0 mozillafestival.org
-0.0.0.0 mozillafirefox.org
 0.0.0.0 mozillafoundation.com
 0.0.0.0 mozillafoundation.eu
 0.0.0.0 mozillafoundation.jp
@@ -8359,7 +8344,6 @@
 0.0.0.0 mx2.corp.phx1.mozilla.com
 0.0.0.0 mx2.mail.corp.phx1.mozilla.com
 0.0.0.0 mx2.mail.scl3.mozilla.com
-0.0.0.0 mx2.pocket.com
 0.0.0.0 mx2.scl3.mozilla.com
 0.0.0.0 mx2i.mail.corp.phx1.mozilla.com
 0.0.0.0 mx2i.scl3.mozilla.com
@@ -8367,7 +8351,6 @@
 0.0.0.0 mxr-test.konigsberg.mozilla.org
 0.0.0.0 mxr.mozilla.org
 0.0.0.0 my.firefox.ru
-0.0.0.0 my.pocket.com
 0.0.0.0 my2chmatome.mozilla.com
 0.0.0.0 myblogwhat.mozilla.com
 0.0.0.0 mycars.mozilla.com
@@ -8484,7 +8467,6 @@
 0.0.0.0 ng069f0j6c442lkavmp130bjiiagbbj3.mozilla.org
 0.0.0.0 ngraf0q31iocudgjqme4n1qclnrpt2jc.mozilla.org
 0.0.0.0 ni6docce7638lsrh3aal0ta38425mk49.mozilla.org
-0.0.0.0 nightly.firefox.org
 0.0.0.0 nightly.maven.mozilla.org
 0.0.0.0 nightly.mozilla.org
 0.0.0.0 nimbus-api.mozilla.org
@@ -8561,10 +8543,8 @@
 0.0.0.0 ns03.geo.mozilla.com
 0.0.0.0 ns1-zlbg.vips.scl3.mozilla.com
 0.0.0.0 ns1.mozilla.com
-0.0.0.0 ns1.pocket.com
 0.0.0.0 ns1s.geo.mozilla.com
 0.0.0.0 ns2.firefox.ru
-0.0.0.0 ns2.pocket.com
 0.0.0.0 ns2a5.pubdmz.phx1.mozilla.com
 0.0.0.0 ns54m6hgq0d1dk8i2apg3is241ak3iql.mozilla.org
 0.0.0.0 nslb01k.sj.mozilla.com
@@ -9215,7 +9195,6 @@
 0.0.0.0 pocket-ai.mozilla.com
 0.0.0.0 pocket-analytics.com
 0.0.0.0 pocket-client.getpocket.dev
-0.0.0.0 pocket-client.pocket.com
 0.0.0.0 pocket-content.com
 0.0.0.0 pocket-discovery.com
 0.0.0.0 pocket-events.com
@@ -9238,7 +9217,6 @@
 0.0.0.0 pocket.api.firefox.com
 0.0.0.0 pocket.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 pocket.co
-0.0.0.0 pocket.com
 0.0.0.0 pocket.moz.works
 0.0.0.0 pocket.mozilla.com
 0.0.0.0 pocket.services.mozilla.com
@@ -9261,7 +9239,6 @@
 0.0.0.0 popcornjs.org
 0.0.0.0 portal1.mdc1.mozilla.com
 0.0.0.0 portland.moz.works
-0.0.0.0 power.pocket.com
 0.0.0.0 powershell.mozilla.org
 0.0.0.0 ppo.mozilla.org
 0.0.0.0 ppp.mozilla.com
@@ -10238,7 +10215,6 @@
 0.0.0.0 smoke-hubs.mozilla.com
 0.0.0.0 smoke.mozilla.com
 0.0.0.0 smol.mozilla.ai
-0.0.0.0 sms.pocket.com
 0.0.0.0 smtp.getpocket.com
 0.0.0.0 smtp.mozilla.com
 0.0.0.0 smtp.mozilla.org
@@ -11845,7 +11821,6 @@
 0.0.0.0 vpn.fpn.firefox.com
 0.0.0.0 vpn.mozilla.com
 0.0.0.0 vpn.mozilla.org
-0.0.0.0 vpn.pocket.com
 0.0.0.0 vpn.sfo1.mozilla.com
 0.0.0.0 vpn1.moz.works
 0.0.0.0 vpn1.pubcorp.scl3.mozilla.com
@@ -11971,7 +11946,6 @@
 0.0.0.0 watchos.mozilla.org
 0.0.0.0 wav2vec.mozilla.org
 0.0.0.0 wd.getpocket.com
-0.0.0.0 wd.pocket.com
 0.0.0.0 wd9.getpocket.com
 0.0.0.0 wde.mozilla.org
 0.0.0.0 wde1.corpdmz.mdc1.mozilla.com
@@ -12039,7 +12013,6 @@
 0.0.0.0 webmail.e.mozilla.org
 0.0.0.0 webmail.firefox.es
 0.0.0.0 webmail.lists.thunderbird.net
-0.0.0.0 webmail.pocket.com
 0.0.0.0 webmailq.lists.thunderbird.net
 0.0.0.0 webmails.firefox.es
 0.0.0.0 webnev.mozilla.org
@@ -12240,7 +12213,6 @@
 0.0.0.0 www.acorn.firefox.com
 0.0.0.0 www.addons-reviewer-guide.thunderbird.net
 0.0.0.0 www.addons-stage.thunderbird.net
-0.0.0.0 www.addons.firefox.org
 0.0.0.0 www.admin-api.getpocket.com
 0.0.0.0 www.admin-api.getpocket.dev
 0.0.0.0 www.admin-stage.basket.moz.works
@@ -12257,7 +12229,6 @@
 0.0.0.0 www.api.fakespot.com
 0.0.0.0 www.api.getpocket.com
 0.0.0.0 www.api.lando.services.mozilla.com
-0.0.0.0 www.api.pocket.com
 0.0.0.0 www.api.profiler.firefox.com
 0.0.0.0 www.app.getpocket.com
 0.0.0.0 www.artemb.getpocket.dev
@@ -12412,7 +12383,6 @@
 0.0.0.0 www.firefox.fr
 0.0.0.0 www.firefox.it
 0.0.0.0 www.firefox.jp
-0.0.0.0 www.firefox.org
 0.0.0.0 www.firefox.pl
 0.0.0.0 www.firefox.ru
 0.0.0.0 www.firefox.tw
@@ -12488,12 +12458,10 @@
 0.0.0.0 www.lumigator.mozilla.ai
 0.0.0.0 www.m.input.mozilla.com
 0.0.0.0 www.mail.firefox.es
-0.0.0.0 www.mail.firefox.org
 0.0.0.0 www.mail.mozilla.org
 0.0.0.0 www.mail.thunderbird.net
 0.0.0.0 www.mail.thunderbird.top
 0.0.0.0 www.marketplace.firefox.com
-0.0.0.0 www.marketplace.firefox.org
 0.0.0.0 www.mdn.dev
 0.0.0.0 www.media.taskcluster.net
 0.0.0.0 www.meet.thunderbird.net
@@ -12535,15 +12503,12 @@
 0.0.0.0 www.new.thunderbird.net
 0.0.0.0 www.news.fakespot.com
 0.0.0.0 www.nextcloud.thunderbird.net
-0.0.0.0 www.nightly.firefox.org
 0.0.0.0 www.nightly.mozilla.org
 0.0.0.0 www.nl.www.mozilla.com
 0.0.0.0 www.nlp.api.fakespot.com
 0.0.0.0 www.normandy.services.mozilla.com
 0.0.0.0 www.notifications-stage.thunderbird.net
 0.0.0.0 www.notifications.thunderbird.net
-0.0.0.0 www.ns1.pocket.com
-0.0.0.0 www.ns2.pocket.com
 0.0.0.0 www.nucleus-dev.frankfurt.moz.works
 0.0.0.0 www.nucleus-stage.frankfurt.moz.works
 0.0.0.0 www.nucleus.dev.fr.moz.works
@@ -12567,8 +12532,6 @@
 0.0.0.0 www.pfm.getpocket.dev
 0.0.0.0 www.photon.design.firefox.com
 0.0.0.0 www.pocket-client.getpocket.dev
-0.0.0.0 www.pocket-client.pocket.com
-0.0.0.0 www.pocket.com
 0.0.0.0 www.pocket.moz.works
 0.0.0.0 www.premium.firefox.com
 0.0.0.0 www.private-gpt.getpocket.dev
@@ -12609,7 +12572,6 @@
 0.0.0.0 www.shareablelistsapi.getpocket.dev
 0.0.0.0 www.shared-snowplow-consumer.getpocket.dev
 0.0.0.0 www.shares-api.getpocket.dev
-0.0.0.0 www.sms.pocket.com
 0.0.0.0 www.smtp1.stage.mail.mdc1.mozilla.com
 0.0.0.0 www.snippets-admin.moz.works
 0.0.0.0 www.snippets-admin.us-west.moz.works

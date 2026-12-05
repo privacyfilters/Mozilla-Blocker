@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 02:09:48 UTC
-# Version: 4.99.78
+# Last modified: 05 December 2026 02:40:14 UTC
+# Version: 4.99.82
 # Syntax: domains (including possible subdomains)
-# Number of entries: 22129
+# Number of entries: 22130
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 addons.mozilla.org
@@ -6150,6 +6150,7 @@ fqbiadhbg6bmjtt4oggmsm1gs0iprts8.mozilla.org
 fr.add-ons.mozilla.com
 fr.moz.works
 fr.mozilla.org
+fr.phish-error.mozilla.com
 fr.start2.mozilla.com
 fr.start3.mozilla.com
 fra.start3.mozilla.com

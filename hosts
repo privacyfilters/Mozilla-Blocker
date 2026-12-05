@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 02:09:48 UTC
-# Version: 4.99.78
+# Last modified: 05 December 2026 02:40:14 UTC
+# Version: 4.99.82
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 22102
+# Number of entries: 22103
 #
 # DoH canary domain(allowed)
 #0.0.0.0 use-application-dns.net
@@ -6152,6 +6152,7 @@
 0.0.0.0 fr.add-ons.mozilla.com
 0.0.0.0 fr.moz.works
 0.0.0.0 fr.mozilla.org
+0.0.0.0 fr.phish-error.mozilla.com
 0.0.0.0 fr.start2.mozilla.com
 0.0.0.0 fr.start3.mozilla.com
 0.0.0.0 fra.start3.mozilla.com

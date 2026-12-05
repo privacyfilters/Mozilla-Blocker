@@ -4,22 +4,29 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns_nomozilla.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 05 December 2026 04:11:19 UTC
-! Version: 4.99.83
+! Last modified: 05 December 2026 17:54:22 UTC
+! Version: 5.0.4
 ! Syntax: Adblock
 ! Number of entries: 675
 !
-!!!! Security-critical hosts (blocked in nomozilla) !!!!
-||firefox.settings.services.mozilla.com.edgesuite.net^
-||mozilla.cloudflare-dns.com*^
-!!! Wildcard rules
-||firefox.com*^
-||mozilla*.*fastly-edge.com^
-||mozilla*.*fastly.net^
+!!! Global rules
 ||mozilla.com*^
-||mozilla.net*^
 ||mozilla.org*^
+||mozilla.net*^
+||mozilla.ai*^
+||firefox.com*^
 ||thunderbird.net*^
+||mozilla*.*fastly.net^
+||mozilla*.*fastly-edge.com^
+||mozilla.com.edgesuite.net^
+||firefox-enterprise.com^
+||mozilla-vpn.com^
+||firefox-relay.com^
+||firefox-monitor.com^
+||otari.ai^
+||mozilladatacollective.com^
+!!! Security-critical hosts (blocked in nomozilla)
+||mozilla.cloudflare-dns.com*^
 !!! External Trackers Mozilla uses on their own sites...
 ||adjust.com^
 ! Google's main analytics tracker
@@ -65,7 +72,7 @@
 ||typeform.com^
 ! Fathom - analytics (Mozilla privacy notice)
 ||usefathom.com^
-!!!!!! Mozilla Products,Brands and Services Direct Urls !!!!!!
+!!! Mozilla Products,Brands and Services Direct Urls
 ||allizom.org^
 ||amo-extensions.com^
 ||amo-extensions.net^
@@ -106,17 +113,14 @@
 ||fakspot.io^
 ||firefox-addons.com^
 ||firefox-dns-perf-test.net^
-||firefox-enterprise.com^
 ||firefox-extensions.com^
 ||firefox-extensions.net^
 ||firefox-extensions.org^
 ||firefox-firefox.com^
 ||firefox-games.org^
-||firefox-monitor.com^
 ||firefox-monitor.net^
 ||firefox-monitor.org^
 ||firefox-portal-detection.com^
-||firefox-relay.com^
 ||firefox-relay.net^
 ||firefox-relay.org^
 ||firefox-updater.com^
@@ -226,10 +230,8 @@
 ||mozilla-uk.org^
 ||mozilla-vc-dev.ramotion.agency^
 ||mozilla-vision.org^
-||mozilla-vpn.com^
 ||mozilla-vpn.io^
 ||mozilla-vpn.net^
-||mozilla.ai^
 ||mozilla.asia^
 ||mozilla.ch^
 ||mozilla.chat^
@@ -459,7 +461,7 @@
 ||webthingsplatform.net^
 ||webthingsplatform.org^
 ||xn--08jp3vya2q.jp^
-!! Mozilla Innovation projects
+!!! Mozilla Innovation projects
 ||anonym.ai^
 ||anonym.co^
 ||anonym.com^
@@ -478,24 +480,22 @@
 ||mozilla-builders.com^
 ||mozilla-builders.org^
 ||mozilla.vc^
-||mozilladatacollective.com^
 ||mozillaventures.com^
 ||octonous.ai^
 ||octonous.com^
 ||orbitbymozilla.com^
 ||orcaready.org^
-||otari.ai^
 ||soloist.ai^
 ||subconscious.network^
 ||tabstack.ai^
-!!!!!! Firefox Forked browser's tracking urls !!!!!!!
+!!! Firefox Forked browser's tracking urls
 ||analytics.waterfox.net^
 ||analyticse.waterfox.net^
 ||matomo.waterfox.net^
 ||stats.waterfox.net^
 ||uma.zen-browser.app^
 ||uma9.zen-browser.app^
-!!!!!! Mozilla infrastructure (AWS/GCP/CDN) !!!!!!
+!!! Mozilla infrastructure (AWS/GCP/CDN)
 ||ai-mozilla.github.io^
 ||allizom.net^
 ||amo-test-1048344596.us-west-2.elb.amazonaws.com^
@@ -556,7 +556,7 @@
 ||taskcluster.net^
 ||telemetry-prod-1054754349.us-east-1.elb.amazonaws.com^
 ||www-mozilla.fastly-edge.com^
-!!!!!! Mozilla community and regional domains !!!!!!
+!!! Mozilla community and regional domains
 ||arewefastyet.com^
 ||arewefirstyet.com^
 ||arewefunyet.com^
@@ -700,7 +700,7 @@
 ||webmakerfoundation.org^
 ||womoz.org^
 ||xulfr.org^
-!!!!!! Mozilla telemetry endpoints (divviup/dummytracker) !!!!!!
+!!! Mozilla telemetry endpoints (divviup/dummytracker)
 ||anonymised.io^
 ||divviup.org^
 ||dummytracker.org^
@@ -711,6 +711,6 @@
 ||tb.pro^
 ||trackertest.org^
 ||tracking-protection-issues.herokuapp.com^
-!!!!!! Remaining Mozilla domains !!!!!!
+!!! Remaining Mozilla domains
 ||addons.mozilla.net.ru^
 ||mozilla.community^

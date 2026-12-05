@@ -4,13 +4,26 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/dnsmasq_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 04:11:19 UTC
-# Version: 4.99.83
+# Last modified: 05 December 2026 17:54:22 UTC
+# Version: 5.0.4
 # Syntax: DNSMasq
 # Number of entries: 676
 #
+# # Global rules
+local=/mozilla.com/
+local=/mozilla.org/
+local=/mozilla.net/
+local=/mozilla.ai/
+local=/firefox.com/
+local=/thunderbird.net/
+local=/mozilla.com.edgesuite.net/
+local=/firefox-enterprise.com/
+local=/mozilla-vpn.com/
+local=/firefox-relay.com/
+local=/firefox-monitor.com/
+local=/otari.ai/
+local=/mozilladatacollective.com/
 # # Security-critical hosts (blocked in nomozilla)
-local=/firefox.settings.services.mozilla.com.edgesuite.net/
 local=/mozilla.cloudflare-dns.com/
 # # Mozilla Products,Brands and Services Direct Urls
 local=/allizom.org/
@@ -53,17 +66,14 @@ local=/fakespot.io/
 local=/fakspot.io/
 local=/firefox-addons.com/
 local=/firefox-dns-perf-test.net/
-local=/firefox-enterprise.com/
 local=/firefox-extensions.com/
 local=/firefox-extensions.net/
 local=/firefox-extensions.org/
 local=/firefox-firefox.com/
 local=/firefox-games.org/
-local=/firefox-monitor.com/
 local=/firefox-monitor.net/
 local=/firefox-monitor.org/
 local=/firefox-portal-detection.com/
-local=/firefox-relay.com/
 local=/firefox-relay.net/
 local=/firefox-relay.org/
 local=/firefox-updater.com/
@@ -173,10 +183,8 @@ local=/mozilla-translate.org/
 local=/mozilla-uk.org/
 local=/mozilla-vc-dev.ramotion.agency/
 local=/mozilla-vision.org/
-local=/mozilla-vpn.com/
 local=/mozilla-vpn.io/
 local=/mozilla-vpn.net/
-local=/mozilla.ai/
 local=/mozilla.asia/
 local=/mozilla.ch/
 local=/mozilla.chat/
@@ -669,13 +677,11 @@ local=/mlpa-prod-prod-mozilla.freetls.fastly.net/
 local=/mozilla-builders.com/
 local=/mozilla-builders.org/
 local=/mozilla.vc/
-local=/mozilladatacollective.com/
 local=/mozillaventures.com/
 local=/octonous.ai/
 local=/octonous.com/
 local=/orbitbymozilla.com/
 local=/orcaready.org/
-local=/otari.ai/
 local=/soloist.ai/
 local=/subconscious.network/
 local=/tabstack.ai/
@@ -686,14 +692,6 @@ local=/matomo.waterfox.net/
 local=/stats.waterfox.net/
 local=/uma.zen-browser.app/
 local=/uma9.zen-browser.app/
-# # Wildcard rules
-local=/firefox.com/
-# WARNING: dnsmasq has no wildcard support: mozilla*.*fastly-edge.com
-# WARNING: dnsmasq has no wildcard support: mozilla*.*fastly.net
-local=/mozilla.com/
-local=/mozilla.net/
-local=/mozilla.org/
-local=/thunderbird.net/
 # # Remaining Mozilla domains & typosquatting
 local=/addons.mozilla.net.ru/
 local=/mozilla.community/

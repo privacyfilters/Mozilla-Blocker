@@ -6,8 +6,8 @@ Mozilla Blocker is a set of filters that block everything from Mozilla including
 
 There are two versions, depending on whether you still want to install add-ons:
 
-* 🟢 **[Regular](#filter-regular)**: blocks everything from Mozilla, but still lets Firefox forks install and update add-ons from the Mozilla extension store.
-* 🔴 **[No Mozilla](#filter-no-mozilla)**: blanket blocks everything from Mozilla, add-ons included. This will compromise the security of Mozilla products. Not recommended for regular users.
+* 🟢 **[Regular](#filter-regular)**: Blocks most connections from Mozilla. This version allows security domains, mdm, firefox/thunderbird installs from winget/chocolatey and addons installs/updates from mozilla extension store.
+* 🔴 **[No Mozilla](#filter-no-mozilla)**: Blanket blocks everything from Mozilla, add-ons included. This will compromise the security of Mozilla products. Not recommended for regular users.
 
 ---
 
@@ -76,7 +76,7 @@ These filters only make sense with **system-wide ad-blockers, DNS sinkholes, and
 
 ## 🟢 Regular Version
 
-Allows Firefox forks to install and update add-ons from the Mozilla extension store.
+Allows mdn(mozilla developer network), firefox installs from package managers like winget and chocolatey, security domains and install/update of add-ons from mozilla extension store.
 
 | Format | Works with | Codeberg | GitHub | CdnjsDelivr |
 | ------ | ---------- | -------- | ------ | -------- |
@@ -100,7 +100,7 @@ For tools where you have to allow domains manually (like Adblock-lean, and likel
 
 ## 🔴 No Mozilla Version
 
-Everything from Mozilla is blanket blocked, **including add-ons**. Not recommended for regular users.
+Everything from Mozilla is blanket blocked, **including security domains and add-ons**. Not recommended for regular users.
 
 > ### 🚨 Caution
 >

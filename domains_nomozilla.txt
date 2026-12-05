@@ -4,11 +4,25 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 04:11:19 UTC
-# Version: 4.99.83
+# Last modified: 05 December 2026 17:54:22 UTC
+# Version: 5.0.4
 # Syntax: domains (including possible subdomains)
-# Number of entries: 22092
+# Number of entries: 22081
 #
+# # Global rules
+mozilla.com
+mozilla.org
+mozilla.net
+mozilla.ai
+firefox.com
+thunderbird.net
+mozilla.com.edgesuite.net
+firefox-enterprise.com
+mozilla-vpn.com
+firefox-relay.com
+firefox-monitor.com
+otari.ai
+mozilladatacollective.com
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 addons.mozilla.org
 addons.thunderbird.net
@@ -37,6 +51,11 @@ shavar.services.mozilla.com
 thunderbird-settings.thunderbird.net
 tracking.services.mozilla.com
 www.content-signature-2.cdn.mozilla.net
+# # Mozilla docs, wiki & resources (blocked in nomozilla)
+developer.mozilla.org
+# # Firefox/Thunderbird installer downloads (blocked in nomozilla)
+download-installer.cdn.mozilla.net
+download.mozilla.org
 # # Addon endpoints blocked even though addons are allowlisted
 blocklisto.addons.thunderbird.net
 crash.addons.mozilla.org
@@ -1175,8 +1194,10 @@ adons.firefox.com
 adp.svn.mozilla.org
 adrrrdippq6v23k4dseob9tg9ervkpd5.mozilla.com
 ads-eu.services.mozilla.com
+ads-img.allizom.org
 ads-img.mozilla.org
 ads-us.services.mozilla.com
+ads.allizom.org
 ads.fakespot.io
 ads.mozilla.org
 ads.services.mozilla.com
@@ -1635,7 +1656,6 @@ api.archive.planet.mozilla.org
 api.boilerplate.svn.mozilla.org
 api.builders.mozilla.org
 api.commonvoice.mozilla.org
-api.developer.mozilla.org
 api.dotcom-gateway-dev.getpocket.dev
 api.dotcom-gateway-stage.getpocket.com
 api.entitlements.mozilla.com
@@ -2350,7 +2370,6 @@ bbko5t992f20iqv4j0ffmhvu71j9b6p0.mozilla.com
 bbm.mozilla.org
 bc1d10jc60pjh0c4njbm91l5nrpeku4p.mozilla.org
 bc9.nightly.mozilla.org
-bcd.developer.mozilla.org
 bcejpqkjrq4f1tuuf8rkrh46tvj4i5dn.mozilla.com
 bcke.planet.mozilla.org
 bdd.mozilla.org
@@ -2453,7 +2472,6 @@ best.practices.mozilla.org
 best.practices.planet.mozilla.org
 bestdeal.planet.mozilla.org
 beta.api.getpocket.com
-beta.developer.mozilla.org
 beta.firefox.com
 beta.mozilla.org
 beta.portal1.mdc1.mozilla.com
@@ -4642,7 +4660,6 @@ developer-stage9m.mozilla.org
 developer-testo.mozilla.org
 developer-zlbi.vips.scl3.mozilla.com
 developer.mozilla.com
-developer.mozilla.org
 developer.portal.planet.mozilla.org
 developer.thunderbird.net
 developerexcusesk.rally.mozilla.org
@@ -4670,7 +4687,6 @@ devil5.security.mozilla.org
 devise-invitableq.nightly.mozilla.org
 devkit.svn.mozilla.org
 devlba.sj.mozilla.com
-devmo.developer.mozilla.org
 devops.mozilla.ai
 devops.mozilla.org
 devopsservices.mozilla.com
@@ -5000,7 +5016,6 @@ dotzu.nightly.mozilla.org
 dotzu5.security.mozilla.org
 dou459o.mozilla.com
 douyuhtml5player.planet.mozilla.org
-download-installer.cdn.mozilla.net
 download-origin-zlb.vips.scl3.mozilla.com
 download-redirect.firefox.com.cn
 download-ssl.firefox.com.cn
@@ -5010,7 +5025,6 @@ download-stats.mozilla.org
 download-stats.r53-2.services.mozilla.com
 download-stats5.mozilla.org
 download.firefox.com.cn
-download.mozilla.org
 download2g.maven.mozilla.org
 downloada.mozilla.com
 downloadcounter.mozilla.com
@@ -5910,7 +5924,6 @@ firefox-ci-tc.mozilla.com
 firefox-ci-tc.services.mozilla.com
 firefox-container.service.mozilla.com
 firefox-dns-perf-test.net
-firefox-enterprise.com
 firefox-extensions.com
 firefox-extensions.net
 firefox-extensions.org
@@ -5918,7 +5931,6 @@ firefox-firefox.com
 firefox-games.org
 firefox-iosm.maven.mozilla.org
 firefox-ml.mozilla.com
-firefox-monitor.com
 firefox-monitor.mozilla.org
 firefox-monitor.net
 firefox-monitor.org
@@ -5928,7 +5940,6 @@ firefox-newtab-proxyc.getpocket.com
 firefox-newtab-proxys.getpocket.com
 firefox-normandy.mozilla.org
 firefox-portal-detection.com
-firefox-relay.com
 firefox-relay.net
 firefox-relay.org
 firefox-settings-attachments-cdn3.stage.mozaws.net
@@ -7355,9 +7366,7 @@ input.mozilla.com
 input.mozilla.org
 insight.mozilla.ai
 insights-portal.mozilla.ai
-insights.developer.mozilla.org
 insights.mozilla.org
-insights9.developer.mozilla.org
 install.kubernetes.cluster.mozilla.org
 install.mozilla.org
 installer.university.svn.mozilla.org
@@ -7791,7 +7800,6 @@ m.input.mozilla.com
 m.input.mozilla.org
 m.mozilla.com
 m.mozilla.org
-m.wiki.mozilla.org
 m19cn49114rmhd515meq6srsfs8n4t3p.mozilla.org
 m20kii6g5pge8l06mo5jacaqi4e4g07k.mozilla.org
 m23cinejectptrc81aqaauhdot9ntgba.mozilla.com
@@ -7863,6 +7871,7 @@ marketplace.cdn.firefox.com.cn
 marketplace.firefox.com
 marketplace.firefox.com.cn
 marketplace.mozilla.org
+mars.qa.ads.nonprod.webservices.mozgcp.net
 maskrcnn.mozilla.org
 master-supporto.acelb.sj.mozilla.com
 master1.ldap.mdc1.mozilla.com
@@ -8133,11 +8142,9 @@ mozilla-uk.org
 mozilla-vc-dev.ramotion.agency
 mozilla-vision.org
 mozilla-voice.mozilla.org
-mozilla-vpn.com
 mozilla-vpn.io
 mozilla-vpn.net
 mozilla-vpn.services.mozilla.com
-mozilla.ai
 mozilla.asia
 mozilla.ch
 mozilla.chat
@@ -10303,8 +10310,10 @@ spidermonkey.mozilla.org
 spinner.mozilla.org
 spocs-dev.getpocket.dev
 spocs-stage.getpocket.dev
+spocs.allizom.net
 spocs.getpocket.com
 spocs.getpocket.dev
+spocs.mozilla.net
 sponsored-content.mozilla.org
 sponsored-tiles.mozilla.org
 sportsgear.mozilla.com
@@ -10552,7 +10561,6 @@ support-stagew.thunderbird.net
 support-trunki.php5stage.mozilla.com
 support.fakespot.com
 support.mozilla.com
-support.mozilla.org
 support.orbit.mozilla.org
 support.thunderbird.net
 supporter.thunderbird.net
@@ -11603,8 +11611,8 @@ upa4ep2sihi66ut0v3rdgkmvvrgemgln.mozilla.org
 update.mozilla.com
 update.mozilla.org
 updates-stage.thunderbird.net
-updates.developer.mozilla.org
 updates.mozilla.org
+updates.push.services.mozilla.com
 updates.services.mozilla.com
 updates.thunderbird.net
 uploads.mozilla.com
@@ -12136,9 +12144,7 @@ whistlepig.mozilla.org
 widgets-qa.getpocket.com
 widgets.getpocket.com
 widgets9.getpocket.com
-wiki.developer.mozilla.org
 wiki.mozilla.com
-wiki.mozilla.org
 wiki7.stage.mozilla.com
 wildcard.bedrock-pocket-dev.gcp.moz.works
 wildcard.bedrock-pocket-prod.gcp.moz.works
@@ -12615,7 +12621,6 @@ www.style.thunderbird.net
 www.subscriptions.firefox.com
 www.support-stage.thunderbird.net
 www.support.mozilla.com
-www.support.mozilla.org
 www.support.thunderbird.net
 www.supporter.thunderbird.net
 www.surveillance.moz.works
@@ -16753,7 +16758,6 @@ marketplacea.cdn.mozilla.net
 marketplacem.zlb.phx.mozilla.net
 marlin.mozilla.net
 mars.prod.ads.prod.webservices.mozgcp.net
-mars.qa.ads.nonprod.webservices.mozgcp.net
 mars.stage.ads.nonprod.webservices.mozgcp.net
 maven-default.prod.mozaws.net
 maven-default.stage.mozaws.net
@@ -18195,7 +18199,6 @@ spcasj8227pa3pjan2tk7egilesk9bl2.mozilla.net
 spebde6sbsjngiqkkmujjmlnso4g2j9c.mozilla.net
 sphosfu8uu0mhlgmvot4hi6ujpcfqdl7.mozilla.net
 spn991boqv02c7ro54uk2pk6davbaqg8.mozilla.net
-spocs.mozilla.net
 spr447cejkanc1pjvo1829q5csh61ekr.mozilla.net
 springfield.nonprod.webservices.mozgcp.net
 sprv5shdbg7477pqjjfjng0bl622to45.mozilla.net
@@ -19259,7 +19262,6 @@ www.dev.tlsobservatory.nonprod.cloudops.mozgcp.net
 www.dev.tokenserver.nonprod.cloudops.mozgcp.net
 www.dev.tooltool.nonprod.cloudops.mozgcp.net
 www.devsvcdev.mozaws.net
-www.download-installer.cdn.mozilla.net
 www.download.cdn.mozilla.net
 www.eventbroker-dev.fxa.nonprod.cloudops.mozgcp.net
 www.eventbroker-prod.fxa.prod.cloudops.mozgcp.net
@@ -19679,7 +19681,6 @@ addons-stage-cdnk.allizom.org
 addons-staging.allizom.org
 addons-updaterb.allizom.org
 addons.allizom.org
-ads.allizom.org
 air-dev.allizom.org
 aircall.allizom.org
 ak.allizom.org
@@ -21211,7 +21212,6 @@ mlpa-prod-prod-mozilla.freetls.fastly.net
 mozilla-builders.com
 mozilla-builders.org
 mozilla.vc
-mozilladatacollective.com
 mozillaventures.com
 mta-sts-stage.tb.pro
 mta-sts.tb.pro
@@ -21219,7 +21219,6 @@ octonous.ai
 octonous.com
 orbitbymozilla.com
 orcaready.org
-otari.ai
 send-backend-stage.tb.pro
 send-backend.tb.pro
 send-stage.tb.pro
@@ -21270,14 +21269,6 @@ stats.waterfox.net
 uma.zen-browser.app
 uma9.zen-browser.app
 www.matomo.waterfox.net
-# # Wildcard rules
-firefox.com
-mozilla*.*fastly-edge.com
-mozilla*.*fastly.net
-mozilla.com
-mozilla.net
-mozilla.org
-thunderbird.net
 # # Anonymity-related services (anonymco)
 www.anonymco.com
 wwwsdu.anonymco.com

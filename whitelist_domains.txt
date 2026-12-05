@@ -3,9 +3,9 @@
 # and Thunderbird/Betterbird email account setup.
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/whitelist_domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
-# Last modified: 05 December 2026 02:05:26 UTC
+# Last modified: 05 December 2026 16:49:32 UTC
 # Syntax: plain domains (whitelist)
-# Number of entries: 25
+# Number of entries: 28
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 addons.mozilla.org
@@ -35,3 +35,8 @@ shavar.services.mozilla.com
 thunderbird-settings.thunderbird.net
 tracking.services.mozilla.com
 www.content-signature-2.cdn.mozilla.net
+# Firefox/Thunderbird installer downloads (winget, Chocolatey)
+download-installer.cdn.mozilla.net
+download.mozilla.org
+# Mozilla docs, wiki & resources (allowed)
+developer.mozilla.org

@@ -25,61 +25,52 @@ There are two versions, depending on whether you still want to install add-ons:
 
 ---
 
-## 🔔 Temporary Notice (Oct 2026)
-
-Due to a recent security issue with the Emudhra certificate authority (their
-private keys were compromised, CVE-2026-113470), Firefox needs to fetch updated
-certificate revocation lists. **I've temporarily allowed the 7 Mozilla hosts
-that Firefox uses for CRLite and OneCRL delivery** — so revocation updates can
-get through:
-
-- `firefox.settings.services.mozilla.com` — Remote Settings API (CRLite collection)
-- `firefox.settings.services.mozilla.com.edgesuite.net` — Akamai edge (Remote Settings)
-- `firefox-settings-attachments.cdn.mozilla.net` — CRLite blob attachments
-- `content-signature-2.cdn.mozilla.net` — signature verification
-- `content-signature-2m.cdn.mozilla.net` — signature verification (variant)
-- `www.content-signature-2.cdn.mozilla.net` — signature verification (www variant)
-- `aus5.mozilla.org` — OneCRL (intermediate-CA revocation) + self-updates
-
-The Emudhra revocation was pushed via OneCRL/CRLite through these exact hosts.
-These will be re-blocked in 1–2 weeks once the updates have propagated.
-
----
-
 ## ⚠️ Before You Use It
 
 These filters only make sense with **system-wide ad-blockers, DNS sinkholes, and hosts-based blocking**. Browser extensions can't do the job here, since the point is to stop Mozilla connections before they leave your network or device.
 
-> ## ⚠️ General security tradeoff
+> ## ⚠️ General Tradeoff and Security Warning
 >
-> This blocklist stops Mozilla connections — which includes the hosts Firefox
-> uses to fetch certificate revocation updates (CRLite and OneCRL). Deliberate
-> tradeoff, not a bug.
+> This list blocks Mozilla connections. The **regular** version leaves a few
+> Mozilla hosts unblocked, because blocking them breaks the browser's own
+> security instead of Mozilla's tracking:
 >
-> When those hosts are blocked, Firefox can't refresh CRLite (its revoked-cert
-> database). It falls back to OCSP soft-fail (error = "certificate OK"). Since
-> Firefox 142, DV revocation depends on CRLite.
+> - **Certificate revocation** (CRLite and OneCRL). Firefox checks if a site's
+>   certificate was revoked. Block the delivery hosts and it can't update that
+>   database, so a revoked certificate may still be accepted.
+> - **The add-on blocklist.** The list that disables a malicious or
+>   compromised extension.
+> - **Tracking-protection lists.** The blocklists Enhanced Tracking
+>   Protection uses.
+> - **DNS over HTTPS.** Firefox's encrypted DNS resolver.
+> - **The Cisco OpenH264 codec.** Firefox downloads it at runtime for H.264
+>   video (YouTube, video calls).
 >
-> **To restore revocation coverage, allowlist these hosts in your DNS
-> (AdGuard Home, Pi-hole, etc.):**
+> The **No Mozilla** version blocks the first four — revocation, the add-on
+> blocklist, tracking protection and DoH. That is the point of it, and it is
+> why it is not safe for daily use. Mozilla's actual data collection is only a
+> small part of what gets blocked. The OpenH264 codec stays unblocked in both
+> versions, since blocking it breaks video playback, not security.
 >
-> ```
-> firefox.settings.services.mozilla.com
-> firefox.settings.services.mozilla.com.edgesuite.net
-> firefox-settings-attachments.cdn.mozilla.net
-> content-signature-2.cdn.mozilla.net
-> content-signature-2m.cdn.mozilla.net
-> www.content-signature-2.cdn.mozilla.net
-> aus5.mozilla.org
-> ```
+> The regular version is the safer default. The exact allow list is in
+> `whitelist_domains.txt`.
 >
-> `aus5.mozilla.org` also carries OneCRL (intermediate-CA revocation) and browser
-> self-updates. Distro Firefox (pacman/apt/dnf) gets browser patches either way.
->
-> After a major CA compromise, the safest move is to temporarily disable this
-> filterlist, let Firefox pull a fresh CRLite, then re-enable it. Your call.
->
-> (Google Safe Browsing at `safebrowsing.googleapis.com` is untouched.)
+> > ### 🚨 Caution: the No Mozilla version is not safe
+> >
+> > The No Mozilla filter blocks the security hosts that Firefox, Thunderbird
+> > and their forks rely on. That means:
+> >
+> > - **No certificate revocation.** A revoked or stolen certificate may still
+> >   be accepted, so a hijacked site can look legitimate.
+> > - **No add-on blocklist.** A malicious extension won't be flagged or
+> >   disabled.
+> > - **No tracking protection.** Enhanced Tracking Protection loses its lists.
+> > - **No DNS over HTTPS.** Encrypted DNS falls back to the system resolver.
+> >
+> > This applies to Firefox and its forks, and to Thunderbird and its forks.
+> > Use the No Mozilla version only on a machine you don't depend on, or don't
+> > use it. If you just want Mozilla's data collection gone, the regular
+> > version already does that without giving up security.
 
 ---
 
@@ -114,6 +105,13 @@ For tools where you have to allow domains manually (like Adblock-lean, and likel
 ## 🔴 No Mozilla Version
 
 Everything from Mozilla is blanket blocked, **including add-ons**. Not recommended for regular users.
+
+> ### 🚨 Caution
+>
+> This is the lock-down version: it also blocks the security hosts described
+> in the tradeoff above, so Firefox, Thunderbird and their forks can no longer
+> protect themselves. Use it only on a machine you don't depend on, or stick
+> with the regular version.
 
 | Format | Works with | Codeberg | GitHub | CdnjsDelivr |
 | ------ | ---------- | -------- | ------ | -------- |
@@ -257,16 +255,12 @@ These filter lists are provided **as-is**, for privacy-conscious users who
 understand the tradeoff. The author is not responsible for any security incident,
 revoked or rogue certificate, or other consequence arising from using, misusing,
 or failing to update these filters. **You are responsible for your own security
-posture** — these filters block Mozilla connections, which includes the hosts
-Firefox uses to fetch certificate revocation updates (CRLite and OneCRL). When
-those hosts are blocked, Firefox falls back to OCSP soft-fail, meaning a
-revoked certificate may still be treated as valid.
+posture** — the No Mozilla version also blocks the hosts Firefox uses to
+fetch certificate revocation updates (CRLite and OneCRL). When those are
+blocked, Firefox falls back to OCSP soft-fail, meaning a revoked certificate
+may still be treated as valid. The regular version keeps them working.
 
-As of October 2026, the 7 revocation hosts are temporarily allowed due to the
-Emudhra CA compromise, but they will be re-blocked. If/when they are blocked
-again, you'll need to allowlist them in your DNS (AdGuard Home, Pi-hole, etc.)
-or disable this filterlist to restore revocation coverage. Keep a
-threat-intelligence filterlist (e.g. HaGeZi TIF, which covers bad domains, not
-revoked certificates), keep your browser package updates current, and run
-system-wide malware prevention. Nothing here is warranted to be error-free or
-fit for any particular purpose.
+If you use the No Mozilla version, keep a threat-intelligence filterlist (e.g.
+HaGeZi TIF, which covers bad domains, not revoked certificates), keep your
+browser package updates current, and run system-wide malware prevention.
+Nothing here is warranted to be error-free or fit for any particular purpose.

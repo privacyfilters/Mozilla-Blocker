@@ -3,14 +3,12 @@
 # and Thunderbird/Betterbird email account setup.
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/whitelist_domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
-# Last modified: 16 November 2026 19:55:38 UTC
+# Last modified: 05 December 2026 02:05:26 UTC
 # Syntax: plain domains (whitelist)
-# Number of entries: 17
+# Number of entries: 25
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
-addons.basilisk-browser.org
 addons.mozilla.org
-addons.palemoon.org
 addons.thunderbird.net
 versioncheck-bg.addons.mozilla.org
 versioncheck-bg.addons.thunderbird.net
@@ -19,11 +17,21 @@ versioncheck.addons.thunderbird.net
 # # Betterbird/Thunderbird urls (blocked in nomozilla)
 autoconfig.thunderbird.net
 live.thunderbird.net
-# Firefox security-critical (CRLite/OneCRL) hosts - TEMPORARILY ALLOWED for Emudhra CRLite/OneCRL delivery. Will be re-blocked.
+# # Security-critical hosts (blocked in nomozilla)
+aus.thunderbird.net
 aus5.mozilla.org
+blocklist.addons.mozilla.org
+blocklist.addons.thunderbird.net
+blocklisto.addons.mozilla.org
 content-signature-2.cdn.mozilla.net
 content-signature-2m.cdn.mozilla.net
 firefox-settings-attachments.cdn.mozilla.net
 firefox.settings.services.mozilla.com
 firefox.settings.services.mozilla.com.edgesuite.net
+mozilla.cloudflare-dns.com
+services.addons.mozilla.org
+services.addons.thunderbird.net
+shavar.services.mozilla.com
+thunderbird-settings.thunderbird.net
+tracking.services.mozilla.com
 www.content-signature-2.cdn.mozilla.net

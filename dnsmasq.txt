@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/dnsmasq.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 05 December 2026 17:54:22 UTC
-# Version: 5.0.4
+# Last modified: 09 December 2026 18:17:52 UTC
+# Version: 5.0.8
 # Syntax: DNSMasq
-# Number of entries: 713
+# Number of entries: 718
 #
 # # Mozilla Addons
 server=/addons.mozilla.org/
@@ -30,7 +30,7 @@ server=/content-signature-2m.cdn.mozilla.net/
 server=/firefox-settings-attachments.cdn.mozilla.net/
 server=/firefox.settings.services.mozilla.com/
 server=/firefox.settings.services.mozilla.com.edgesuite.net/
-server=/mozilla.cloudflare-dns.com/
+server=/mozilla.map.fastly.net/
 server=/services.addons.mozilla.org/
 server=/services.addons.thunderbird.net/
 server=/shavar.services.mozilla.com/
@@ -38,11 +38,17 @@ server=/thunderbird-settings.thunderbird.net/
 server=/tracking.services.mozilla.com/
 server=/www.content-signature-2.cdn.mozilla.net/
 # Mozilla docs, wiki & resources (allowed)
+server=/blog.mozilla.org/
+server=/bugzilla.mozilla.org/
 server=/developer.mozilla.org/
+server=/hg.mozilla.org/
+server=/searchfox.org/
+server=/support.mozilla.org/
+server=/wiki.mozilla.org/
 # Firefox/Thunderbird installer downloads (winget, Chocolatey)
 server=/download-installer.cdn.mozilla.net/
 server=/download.mozilla.org/
-!!! Global rules
+#!! Global rules
 local=/mozilla.com/
 local=/mozilla.org/
 local=/mozilla.net/
@@ -140,7 +146,6 @@ local=/firefox.fr/
 local=/firefox.hl.cn/
 local=/firefox.it/
 local=/firefox.jp/
-local=/firefox.map.fastly.net/
 local=/firefox.net/
 local=/firefox.pl/
 local=/firefox.private.network/
@@ -174,7 +179,6 @@ local=/machinelearningmoz.com/
 local=/main.shared.global.mozilla.akadns.net/
 local=/mecha-mozilla.org/
 local=/mofoprod.net/
-local=/monitor-prod-mozilla.fastly-edge.com/
 local=/moz.la/
 local=/moz.works/
 local=/mozilla-africa.org/
@@ -209,7 +213,6 @@ local=/mozilla-monitor.net/
 local=/mozilla-monitor.org/
 local=/mozilla-nepal.org/
 local=/mozilla-nimbus.org/
-local=/mozilla-ohttp.fastly-edge.com/
 local=/mozilla-pakistan.org/
 local=/mozilla-pulse.org/
 local=/mozilla-relay.com/
@@ -231,7 +234,6 @@ local=/mozilla.asia/
 local=/mozilla.ch/
 local=/mozilla.chat/
 local=/mozilla.cloud/
-local=/mozilla.cloudfront.net/
 local=/mozilla.club/
 local=/mozilla.com/
 local=/mozilla.community.br/
@@ -432,8 +434,6 @@ local=/stage-thundermail.com/
 local=/stateofopensource.ai/
 local=/study-mozilla.org/
 local=/supportmozilla.org/
-local=/telemetry-backend.id.thunderbird.net.edgesuite.net/
-local=/telemetry.api.thunderbird.net.edgesuite.net/
 local=/thanks.dev/
 local=/thunderbird-mail.com/
 local=/thunderbird-mail.net/
@@ -457,13 +457,30 @@ local=/webthingsplatform.net/
 local=/webthingsplatform.org/
 local=/xn--08jp3vya2q.jp/
 # # Mozilla infrastructure (AWS/GCP/CDN)
-local=/ai-mozilla.github.io/
 local=/allizom.net/
+local=/fxa-prod.us-west-2.elasticbeanstalk.com/
+local=/mdn.dev/
+local=/mdnplay.dev/
+local=/mdnyalp.dev/
+local=/mozaws.com/
+local=/mozaws.net/
+local=/mozgcp.net/
+local=/mozilla.cloud.looker.com/
+local=/mozilla.cloudflare.com/
+local=/mozilla.net/
+local=/mozilla.slack.com/
+local=/mozillaamo.wpengine.com/
+local=/mozit.cloud/
+local=/mozworks.net/
+local=/taskcluster.net/
+# # Mozilla endpoints on third-party infrastructure
+local=/ai-mozilla.github.io/
 local=/amo-test-1048344596.us-west-2.elb.amazonaws.com/
 local=/asan-nightly-frontend-elb-1348905149.us-east-2.elb.amazonaws.com/
 local=/debug-ping-preview.firebaseapp.com/
 local=/firefox-test-accounts.auth0.com/
 local=/firefox.cloudflare-dns.com/
+local=/firefox.map.fastly.net/
 local=/fxa-auth-server.herokuapp.com/
 local=/fxa-auth0.auth0.com/
 local=/fxa-content-server.herokuapp.com/
@@ -472,7 +489,6 @@ local=/fxa-email-service.herokuapp.com/
 local=/fxa-management-api.herokuapp.com/
 local=/fxa-marketplace.herokuapp.com/
 local=/fxa-oauth-server.herokuapp.com/
-local=/fxa-prod.us-west-2.elasticbeanstalk.com/
 local=/fxa-profile-server.herokuapp.com/
 local=/fxa-push-server.herokuapp.com/
 local=/fxa-rate-limits.herokuapp.com/
@@ -481,14 +497,9 @@ local=/fxa-statsd-exporter.herokuapp.com/
 local=/fxa-verification-server.herokuapp.com/
 local=/hg-edge-mozilla.fastly-edge.com/
 local=/incoming.telemetry.mozilla.org.edgesuite.net/
-local=/mdn.dev/
-local=/mdnplay.dev/
-local=/mdnyalp.dev/
 local=/mlpa-nonprod-stage-mozilla.global.ssl.fastly.net/
 local=/mlpa-prod-prod-mozilla.global.ssl.fastly.net/
-local=/mozaws.com/
-local=/mozaws.net/
-local=/mozgcp.net/
+local=/monitor-prod-mozilla.fastly-edge.com/
 local=/mozilla-devrel.github.io/
 local=/mozilla-download.fastly-edge.com/
 local=/mozilla-foundation.github.io/
@@ -496,27 +507,22 @@ local=/mozilla-iot.github.io/
 local=/mozilla-llms.github.io/
 local=/mozilla-ohttp-dap.mozilla.fastly-edge.com/
 local=/mozilla-ohttp-fakespot.fastly-edge.com/
+local=/mozilla-ohttp.fastly-edge.com/
 local=/mozilla-pontoon-staging.herokuapp.com/
 local=/mozilla-pontoon.herokuapp.com/
 local=/mozilla.auth0.com/
-local=/mozilla.cloud.looker.com/
+local=/mozilla.cloudflare-dns.com/
 local=/mozilla.cloudflare-dns.com.cdn.cloudflare.net/
-local=/mozilla.cloudflare.com/
+local=/mozilla.cloudfront.net/
 local=/mozilla.github.io/
-local=/mozilla.map.fastly.net/
-local=/mozilla.net/
 local=/mozilla.org.cdn.cloudflare.net/
 local=/mozilla.sentry.io/
-local=/mozilla.slack.com/
-local=/mozillaamo.wpengine.com/
 local=/mozillascience.github.io/
-local=/mozit.cloud/
-local=/mozworks.net/
 local=/ohttp-merino.mozilla.fastly-edge.com/
 local=/pipeline-incoming-prod-elb-149169523.us-west-2.elb.amazonaws.com/
-local=/searchfox.org/
-local=/taskcluster.net/
+local=/telemetry-backend.id.thunderbird.net.edgesuite.net/
 local=/telemetry-prod-1054754349.us-east-1.elb.amazonaws.com/
+local=/telemetry.api.thunderbird.net.edgesuite.net/
 local=/www-mozilla.fastly-edge.com/
 # # Mozilla community and regional domains
 local=/arewefastyet.com/

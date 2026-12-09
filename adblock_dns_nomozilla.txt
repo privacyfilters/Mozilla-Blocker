@@ -4,8 +4,8 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns_nomozilla.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 05 December 2026 17:54:22 UTC
-! Version: 5.0.4
+! Last modified: 09 December 2026 18:17:52 UTC
+! Version: 5.0.8
 ! Syntax: Adblock
 ! Number of entries: 675
 !
@@ -26,7 +26,9 @@
 ||otari.ai^
 ||mozilladatacollective.com^
 !!! Security-critical hosts (blocked in nomozilla)
-||mozilla.cloudflare-dns.com*^
+||mozilla.map.fastly.net^
+! # Mozilla docs, wiki & resources (blocked in nomozilla)
+||searchfox.org^
 !!! External Trackers Mozilla uses on their own sites...
 ||adjust.com^
 ! Google's main analytics tracker
@@ -145,7 +147,6 @@
 ||firefox.hl.cn^
 ||firefox.it^
 ||firefox.jp^
-||firefox.map.fastly.net^
 ||firefox.net*^
 ||firefox.pl^
 ||firefox.private.network^
@@ -179,7 +180,6 @@
 ||main.shared.global.mozilla.akadns.net^
 ||mecha-mozilla.org^
 ||mofoprod.net^
-||monitor-prod-mozilla.fastly-edge.com^
 ||moz.la^
 ||moz.works^
 ||mozilla-africa.org^
@@ -214,7 +214,6 @@
 ||mozilla-monitor.org^
 ||mozilla-nepal.org^
 ||mozilla-nimbus.org^
-||mozilla-ohttp.fastly-edge.com^
 ||mozilla-pakistan.org^
 ||mozilla-pulse.org^
 ||mozilla-relay.com^
@@ -236,7 +235,6 @@
 ||mozilla.ch^
 ||mozilla.chat^
 ||mozilla.cloud^
-||mozilla.cloudfront.net^
 ||mozilla.club^
 ||mozilla.com^
 ||mozilla.community.br^
@@ -437,8 +435,6 @@
 ||stateofopensource.ai^
 ||study-mozilla.org^
 ||supportmozilla.org^
-||telemetry-backend.id.thunderbird.net.edgesuite.net^
-||telemetry.api.thunderbird.net.edgesuite.net^
 ||thanks.dev^
 ||thunderbird-mail.com^
 ||thunderbird-mail.net^
@@ -496,13 +492,30 @@
 ||uma.zen-browser.app^
 ||uma9.zen-browser.app^
 !!! Mozilla infrastructure (AWS/GCP/CDN)
-||ai-mozilla.github.io^
 ||allizom.net^
+||fxa-prod.us-west-2.elasticbeanstalk.com^
+||mdn.dev^
+||mdnplay.dev^
+||mdnyalp.dev^
+||mozaws.com^
+||mozaws.net^
+||mozgcp.net^
+||mozilla.cloud.looker.com^
+||mozilla.cloudflare.com^
+||mozilla.net^
+||mozilla.slack.com^
+||mozillaamo.wpengine.com^
+||mozit.cloud^
+||mozworks.net^
+||taskcluster.net^
+! # Mozilla endpoints on third-party infrastructure
+||ai-mozilla.github.io^
 ||amo-test-1048344596.us-west-2.elb.amazonaws.com^
 ||asan-nightly-frontend-elb-1348905149.us-east-2.elb.amazonaws.com^
 ||debug-ping-preview.firebaseapp.com^
 ||firefox-test-accounts.auth0.com^
 ||firefox.cloudflare-dns.com^
+||firefox.map.fastly.net^
 ||fxa-auth-server.herokuapp.com^
 ||fxa-auth0.auth0.com^
 ||fxa-content-server.herokuapp.com^
@@ -511,7 +524,6 @@
 ||fxa-management-api.herokuapp.com^
 ||fxa-marketplace.herokuapp.com^
 ||fxa-oauth-server.herokuapp.com^
-||fxa-prod.us-west-2.elasticbeanstalk.com^
 ||fxa-profile-server.herokuapp.com^
 ||fxa-push-server.herokuapp.com^
 ||fxa-rate-limits.herokuapp.com^
@@ -520,14 +532,9 @@
 ||fxa-verification-server.herokuapp.com^
 ||hg-edge-mozilla.fastly-edge.com^
 ||incoming.telemetry.mozilla.org.edgesuite.net^
-||mdn.dev^
-||mdnplay.dev^
-||mdnyalp.dev^
 ||mlpa-nonprod-stage-mozilla.global.ssl.fastly.net^
 ||mlpa-prod-prod-mozilla.global.ssl.fastly.net^
-||mozaws.com^
-||mozaws.net^
-||mozgcp.net^
+||monitor-prod-mozilla.fastly-edge.com^
 ||mozilla-devrel.github.io^
 ||mozilla-download.fastly-edge.com^
 ||mozilla-foundation.github.io^
@@ -535,26 +542,21 @@
 ||mozilla-llms.github.io^
 ||mozilla-ohttp-dap.mozilla.fastly-edge.com^
 ||mozilla-ohttp-fakespot.fastly-edge.com^
+||mozilla-ohttp.fastly-edge.com^
 ||mozilla-pontoon-staging.herokuapp.com^
 ||mozilla-pontoon.herokuapp.com^
 ||mozilla.auth0.com^
-||mozilla.cloud.looker.com^
-||mozilla.cloudflare.com^
+||mozilla.cloudflare-dns.com*^
+||mozilla.cloudfront.net^
 ||mozilla.github.io^
-||mozilla.map.fastly.net^
-||mozilla.net^
 ||mozilla.org.cdn.cloudflare.net^
 ||mozilla.sentry.io^
-||mozilla.slack.com^
-||mozillaamo.wpengine.com^
 ||mozillascience.github.io^
-||mozit.cloud^
-||mozworks.net^
 ||ohttp-merino.mozilla.fastly-edge.com^
 ||pipeline-incoming-prod-elb-149169523.us-west-2.elb.amazonaws.com^
-||searchfox.org^
-||taskcluster.net^
+||telemetry-backend.id.thunderbird.net.edgesuite.net^
 ||telemetry-prod-1054754349.us-east-1.elb.amazonaws.com^
+||telemetry.api.thunderbird.net.edgesuite.net^
 ||www-mozilla.fastly-edge.com^
 !!! Mozilla community and regional domains
 ||arewefastyet.com^

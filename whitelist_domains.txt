@@ -3,21 +3,21 @@
 # and Thunderbird/Betterbird email account setup.
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/whitelist_domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
-# Last modified: 05 December 2026 16:49:32 UTC
+# Last modified: 09 December 2026 14:21:56 UTC
 # Syntax: plain domains (whitelist)
-# Number of entries: 28
+# Number of entries: 34
 #
-# # All addon endpoints, download & account urls (blocked in nomozilla)
+# Addon repositories (allowed)
 addons.mozilla.org
 addons.thunderbird.net
 versioncheck-bg.addons.mozilla.org
 versioncheck-bg.addons.thunderbird.net
 versioncheck.addons.mozilla.org
 versioncheck.addons.thunderbird.net
-# # Betterbird/Thunderbird urls (blocked in nomozilla)
+# Betterbird/Thunderbird autoconfig (allowed)
 autoconfig.thunderbird.net
 live.thunderbird.net
-# # Security-critical hosts (blocked in nomozilla)
+# Security-critical: CRLite/OneCRL, add-on blocklist, tracking lists, DoH, Thunderbird updates
 aus.thunderbird.net
 aus5.mozilla.org
 blocklist.addons.mozilla.org
@@ -28,7 +28,7 @@ content-signature-2m.cdn.mozilla.net
 firefox-settings-attachments.cdn.mozilla.net
 firefox.settings.services.mozilla.com
 firefox.settings.services.mozilla.com.edgesuite.net
-mozilla.cloudflare-dns.com
+mozilla.map.fastly.net
 services.addons.mozilla.org
 services.addons.thunderbird.net
 shavar.services.mozilla.com
@@ -39,4 +39,10 @@ www.content-signature-2.cdn.mozilla.net
 download-installer.cdn.mozilla.net
 download.mozilla.org
 # Mozilla docs, wiki & resources (allowed)
+blog.mozilla.org
+bugzilla.mozilla.org
 developer.mozilla.org
+hg.mozilla.org
+searchfox.org
+support.mozilla.org
+wiki.mozilla.org

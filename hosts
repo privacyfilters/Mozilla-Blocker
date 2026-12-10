@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 09 December 2026 18:17:52 UTC
-# Version: 5.0.8
+# Last modified: 10 December 2026 05:29:44 UTC
+# Version: 5.0.10
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21716
+# Number of entries: 21723
 #
 # DoH canary domain(allowed)
 #0.0.0.0 use-application-dns.net
@@ -16426,6 +16426,7 @@
 0.0.0.0 mbkapqr6skn6ndljp3fr3thd0obmr8oc.mozilla.net
 0.0.0.0 mc.mozilla.net
 0.0.0.0 mc.prod.ads.prod.webservices.mozgcp.net
+0.0.0.0 mc.prod.merino.prod.webservices.mozgcp.net
 0.0.0.0 mc.stage.ads.nonprod.webservices.mozgcp.net
 0.0.0.0 mc1.ber3.mozilla.net
 0.0.0.0 mc1.lon2.mozilla.net
@@ -16819,6 +16820,7 @@
 0.0.0.0 ogulcul4sdiocpakm89cnceuogolhvif.mozilla.net
 0.0.0.0 oh8644fkdu42kgqag9f1amgtabgu0g8q.mozilla.net
 0.0.0.0 ohttp-fakespot.nonprod.webservices.mozgcp.net
+0.0.0.0 ohttp-gateway-mc.prod.merino.prod.webservices.mozgcp.net
 0.0.0.0 ohttp-gateway.nonprod.webservices.mozgcp.net
 0.0.0.0 ohttp-gateway.prod.webservices.mozgcp.net
 0.0.0.0 ohttp.eu-west-1.prod.mozgcp.net
@@ -17106,12 +17108,17 @@
 0.0.0.0 prod-classifyclient.mozgcp.net
 0.0.0.0 prod-classifyclient.normandy.prod.cloudops.mozgcp.net
 0.0.0.0 prod-frame.iodide.prod.dataops.mozgcp.net
+0.0.0.0 prod-games-particle.merino.prod.webservices.mozgcp.net
 0.0.0.0 prod-images.merino.prod.webservices.mozgcp.net
 0.0.0.0 prod-old.mozaws.net
 0.0.0.0 prod-oldk.mozaws.net
 0.0.0.0 prod-origin.moztodon.prod.webservices.mozgcp.net
 0.0.0.0 prod-tokenserver.sync.prod.webservices.mozgcp.net
 0.0.0.0 prod-vpn.mozgcp.net
+0.0.0.0 prod-widgets-kayak-travel.merino.prod.webservices.mozgcp.net
+0.0.0.0 prod-widgets-wrexhamafc.merino.prod.webservices.mozgcp.net
+0.0.0.0 prod-widgets-yahoo-horoscope.merino.prod.webservices.mozgcp.net
+0.0.0.0 prod-widgets-yahoo-solitaire.merino.prod.webservices.mozgcp.net
 0.0.0.0 prod.0din.prod.webservices.mozgcp.net
 0.0.0.0 prod.a.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 prod.absearch.prod.webservices.mozgcp.net

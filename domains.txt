@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 09 December 2026 18:17:52 UTC
-# Version: 5.0.8
+# Last modified: 10 December 2026 05:29:44 UTC
+# Version: 5.0.10
 # Syntax: domains (including possible subdomains)
-# Number of entries: 21716
+# Number of entries: 21723
 #
 # DoH canary domain(allowed)
 #use-application-dns.net
@@ -16426,6 +16426,7 @@ mb3d607bd5qc3pmokf30kqilqepum8ah.mozilla.net
 mbkapqr6skn6ndljp3fr3thd0obmr8oc.mozilla.net
 mc.mozilla.net
 mc.prod.ads.prod.webservices.mozgcp.net
+mc.prod.merino.prod.webservices.mozgcp.net
 mc.stage.ads.nonprod.webservices.mozgcp.net
 mc1.ber3.mozilla.net
 mc1.lon2.mozilla.net
@@ -16819,6 +16820,7 @@ ogs8d57um3bfpvo4eu572ndudm8jbpvt.mozilla.net
 ogulcul4sdiocpakm89cnceuogolhvif.mozilla.net
 oh8644fkdu42kgqag9f1amgtabgu0g8q.mozilla.net
 ohttp-fakespot.nonprod.webservices.mozgcp.net
+ohttp-gateway-mc.prod.merino.prod.webservices.mozgcp.net
 ohttp-gateway.nonprod.webservices.mozgcp.net
 ohttp-gateway.prod.webservices.mozgcp.net
 ohttp.eu-west-1.prod.mozgcp.net
@@ -17106,12 +17108,17 @@ prod-cdn.sumo.mozilla.net
 prod-classifyclient.mozgcp.net
 prod-classifyclient.normandy.prod.cloudops.mozgcp.net
 prod-frame.iodide.prod.dataops.mozgcp.net
+prod-games-particle.merino.prod.webservices.mozgcp.net
 prod-images.merino.prod.webservices.mozgcp.net
 prod-old.mozaws.net
 prod-oldk.mozaws.net
 prod-origin.moztodon.prod.webservices.mozgcp.net
 prod-tokenserver.sync.prod.webservices.mozgcp.net
 prod-vpn.mozgcp.net
+prod-widgets-kayak-travel.merino.prod.webservices.mozgcp.net
+prod-widgets-wrexhamafc.merino.prod.webservices.mozgcp.net
+prod-widgets-yahoo-horoscope.merino.prod.webservices.mozgcp.net
+prod-widgets-yahoo-solitaire.merino.prod.webservices.mozgcp.net
 prod.0din.prod.webservices.mozgcp.net
 prod.a.fakespot.prod.webservices.mozgcp.net
 prod.absearch.prod.webservices.mozgcp.net

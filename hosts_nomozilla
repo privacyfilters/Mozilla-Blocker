@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts_nomozilla
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 10 December 2026 05:29:44 UTC
-# Version: 5.0.10
+# Last modified: 10 December 2026 08:03:32 UTC
+# Version: 5.0.11
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21757
+# Number of entries: 21788
 #
 # # Global rules
 0.0.0.0 mozilla.com
@@ -11217,10 +11217,6 @@
 0.0.0.0 tw.mozilla.org
 0.0.0.0 twitterparty.mozilla.org
 0.0.0.0 u.fakespot.com
-0.0.0.0 u003edetectportal.firefox.com
-0.0.0.0 u003esend.firefox.com
-0.0.0.0 u003ewww.fakespot.com
-0.0.0.0 u003ewww.firefox.com
 0.0.0.0 u01ld2csbndgo896hvmhn6vr5llqjrco.mozilla.org
 0.0.0.0 u0kfpl21h3kftjqiu7r0llj8rovflgdv.mozilla.org
 0.0.0.0 u1fgoq4vrfm3p5gqg93vdkc7etatpvet.mozilla.com
@@ -12308,10 +12304,6 @@
 0.0.0.0 www.truecolours.firefox.com
 0.0.0.0 www.turningred.firefox.com
 0.0.0.0 www.u.fakespot.com
-0.0.0.0 www.u003edetectportal.firefox.com
-0.0.0.0 www.u003esend.firefox.com
-0.0.0.0 www.u003ewww.fakespot.com
-0.0.0.0 www.u003ewww.firefox.com
 0.0.0.0 www.u2.fakespot.com
 0.0.0.0 www.updates-stage.thunderbird.net
 0.0.0.0 www.updates.thunderbird.net
@@ -13411,6 +13403,7 @@
 0.0.0.0 activations.cdn.mozilla.net
 0.0.0.0 active.mozgcp.net
 0.0.0.0 activedata-private.devsvcdev.mozaws.net
+0.0.0.0 activedata-private.devsvcprod.mozaws.net
 0.0.0.0 activedata-public.devsvcdev.mozaws.net
 0.0.0.0 activedata-public.devsvcprod.mozaws.net
 0.0.0.0 activedata-publicg.devsvcdev.mozaws.net
@@ -13566,6 +13559,8 @@
 0.0.0.0 antenna-prod.socorro.prod.webservices.mozgcp.net
 0.0.0.0 antenna-prodo.socorro.prod.webservices.mozgcp.net
 0.0.0.0 antenna-stage.socorro.nonprod.webservices.mozgcp.net
+0.0.0.0 antenna.dev.mozaws.net
+0.0.0.0 antenna.prod.mozaws.net
 0.0.0.0 anttq4jksa1q7g74b94gjk81vfn0a2kr.mozilla.net
 0.0.0.0 ao-prod.data-static-websites.prod.webservices.mozgcp.net
 0.0.0.0 ao-prod.mozgcp.net
@@ -13769,6 +13764,7 @@
 0.0.0.0 assets-prode.sumo.prod.webservices.mozgcp.net
 0.0.0.0 assets-prodk.mozgcp.net
 0.0.0.0 assets-prodm.moztodon.prod.webservices.mozgcp.net
+0.0.0.0 assets-stage.location.nonprod.webservices.mozgcp.net
 0.0.0.0 assets-stage.mozgcp.net
 0.0.0.0 assets-stage.mozsocial.nonprod.webservices.mozgcp.net
 0.0.0.0 assets-stage.moztodon.nonprod.webservices.mozgcp.net
@@ -13798,6 +13794,7 @@
 0.0.0.0 atlantis.mozgcp.net
 0.0.0.0 atlantisg.mozgcp.net
 0.0.0.0 atlantisi.webservices.mozgcp.net
+0.0.0.0 atmo-new.prod.mozaws.net
 0.0.0.0 ato89ilniucc96fm7bc7k6d5cnlb0ofh.mozilla.net
 0.0.0.0 attachments-2-cdn.prod.kinto.prod.cloudops.mozgcp.net
 0.0.0.0 attachments-2-cdnm.prod.kinto.prod.cloudops.mozgcp.net
@@ -14541,6 +14538,7 @@
 0.0.0.0 corpdmz-nat.fw1.untrust.sfo1.mozilla.net
 0.0.0.0 corpdmz-nat.fw1.untrust.tor1.mozilla.net
 0.0.0.0 corpm.scl3.mozilla.net
+0.0.0.0 cosmik.dev.mozaws.net
 0.0.0.0 coverity.prod.cloudops.mozgcp.net
 0.0.0.0 coveritya.mozgcp.net
 0.0.0.0 coverityg.prod.cloudops.mozgcp.net
@@ -14617,6 +14615,7 @@
 0.0.0.0 data-missioncontroli.prod.mozaws.net
 0.0.0.0 data-missioncontroli.stage.mozaws.net
 0.0.0.0 data-monitor-api.prod.dataops.mozgcp.net
+0.0.0.0 data-presto.data.mozaws.net
 0.0.0.0 data-privacy-mapping.nonprod.dataservices.mozgcp.net
 0.0.0.0 data-privacy-mapping.prod.dataservices.mozgcp.net
 0.0.0.0 data-sai.data.mozaws.net
@@ -14727,6 +14726,7 @@
 0.0.0.0 dev.birdbox.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.bouncer.nonprod.cloudops.mozgcp.net
 0.0.0.0 dev.bouncer.nonprod.webservices.mozgcp.net
+0.0.0.0 dev.bounceradmin.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.browser-proxy.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.bugbug.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.bugzilla.nonprod.webservices.mozgcp.net
@@ -14736,6 +14736,7 @@
 0.0.0.0 dev.cicd-demos.nonprod.sandbox.mozgcp.net
 0.0.0.0 dev.cirrus.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.cjms.nonprod.cloudops.mozgcp.net
+0.0.0.0 dev.cms.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.cms.springfield.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.common-voice.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.content-feed-service.nonprod.webservices.mozgcp.net
@@ -14763,8 +14764,10 @@
 0.0.0.0 dev.lando.nonprod.cloudops.mozgcp.net
 0.0.0.0 dev.lando.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.llm-proxy.nonprod.dataservices.mozgcp.net
+0.0.0.0 dev.location.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.mad.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.mapper.nonprod.cloudops.mozgcp.net
+0.0.0.0 dev.marketplace.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.megaphone.nonprod.cloudops.mozgcp.net
 0.0.0.0 dev.merino.nonprod.cloudops.mozgcp.net
 0.0.0.0 dev.merino.nonprod.sandbox.mozgcp.net
@@ -14779,6 +14782,7 @@
 0.0.0.0 dev.nucleus.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.o11y-demo.nonprod.sandbox.mozgcp.net
 0.0.0.0 dev.orbit-api.fakespot.nonprod.webservices.mozgcp.net
+0.0.0.0 dev.orbit-ml-api.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.orbit-ml-front-api.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.otel-django.nonprod.sandbox.mozgcp.net
 0.0.0.0 dev.phabricator.nonprod.cloudops.mozgcp.net
@@ -14811,6 +14815,7 @@
 0.0.0.0 dev.tokenserver.nonprod.cloudops.mozgcp.net
 0.0.0.0 dev.tooltool.nonprod.cloudops.mozgcp.net
 0.0.0.0 dev.treestatus.nonprod.cloudops.mozgcp.net
+0.0.0.0 dev.tsdb-poc.nonprod.sandbox.mozgcp.net
 0.0.0.0 dev.users-api.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.vpn-network-benchmark.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.vpn.nonprod.webservices.mozgcp.net
@@ -15066,6 +15071,7 @@
 0.0.0.0 em6t1g9pts4jcjfb3u3opemuocjfpoas.mozilla.net
 0.0.0.0 email.mozgcp.net
 0.0.0.0 email9.mozgcp.net
+0.0.0.0 embedly-proxy.dev.mozaws.net
 0.0.0.0 emea.mozgcp.net
 0.0.0.0 emqvbnh8990n0op4dee71oa2s153qvup.mozilla.net
 0.0.0.0 emslovq7qtd9ha08a7369a9s7ppr1pqv.mozilla.net
@@ -15276,6 +15282,7 @@
 0.0.0.0 fhrue7oqn46qdtfejhvqejrd98h9kfhs.mozilla.net
 0.0.0.0 file.mozgcp.net
 0.0.0.0 files.mozilla.net
+0.0.0.0 find.dev.mozaws.net
 0.0.0.0 find.prod.mozaws.net
 0.0.0.0 finde.prod.mozaws.net
 0.0.0.0 finmpuokq2d4lfa0rsqc5tuhpfhl8m4r.mozilla.net
@@ -15701,6 +15708,7 @@
 0.0.0.0 hddgp0tn6glo0a2e2tibuupsn6f0rdgf.mozilla.net
 0.0.0.0 he3jk2hf0v2osknk2r9jgdon4vd0ui8b.mozilla.net
 0.0.0.0 heartbleed.prod.mozaws.net
+0.0.0.0 heavyprofile.dev.mozaws.net
 0.0.0.0 hehoel97gqrdvsh8u55jae6nbr0frjhf.mozilla.net
 0.0.0.0 heivstq11thv7a0d08re7cfppnhlrm1o.mozilla.net
 0.0.0.0 hejur0kuqke2egri06qj2r1ml2gop5df.mozilla.net
@@ -16180,6 +16188,7 @@
 0.0.0.0 kibanaq.shared.ap-southeast-1.prod.mozaws.net
 0.0.0.0 kibanay.fxa.us-east-1.stage.mozaws.net
 0.0.0.0 kiblljvfqc37ivgnnc9kf297tcea009e.mozilla.net
+0.0.0.0 kinto-ota.dev.mozaws.net
 0.0.0.0 kinto-testpilot.stage.mozaws.net
 0.0.0.0 kinto-testpilota.stage.mozaws.net
 0.0.0.0 kinto.dev.mozaws.net
@@ -16283,6 +16292,7 @@
 0.0.0.0 legacy.mozgcp.net
 0.0.0.0 lf8bgk3sb3l73k9re46ob21guaq6nv4b.mozilla.net
 0.0.0.0 lfuisis2edt3ledj3cnv9vptov0o8ksn.mozilla.net
+0.0.0.0 lfxcom.stage.productdelivery.nonprod.webservices.mozgcp.net
 0.0.0.0 lg58akce2m7fco99ct9ffl8p0goirdsi.mozilla.net
 0.0.0.0 lgp321cu5nmqrgqu4dvqlg1k07smhs6g.mozilla.net
 0.0.0.0 lh213fur29nt3e9v2ivjlj4dm3lpcj9r.mozilla.net
@@ -16293,6 +16303,7 @@
 0.0.0.0 light-natg.fw1.untrust.lon2.mozilla.net
 0.0.0.0 lighting-nat.fw1.untrust.ber3.mozilla.net
 0.0.0.0 lighting-nat.fw1.untrust.lon2.mozilla.net
+0.0.0.0 linuxfirefoxcom-stage.data-static-websites.nonprod.webservices.mozgcp.net
 0.0.0.0 litellm-gateway-prod.llm-proxy.prod.dataservices.mozgcp.net
 0.0.0.0 litellm-gateway-stage.llm-proxy.nonprod.dataservices.mozgcp.net
 0.0.0.0 live-samples.mdn.mozilla.net
@@ -16478,6 +16489,7 @@
 0.0.0.0 mecfg4bbt0p7fj40ntjqib3ldccq9rn2.mozilla.net
 0.0.0.0 mediacdn.prod.productdelivery.prod.webservices.mozgcp.net
 0.0.0.0 mediacdn.stage.productdelivery.nonprod.webservices.mozgcp.net
+0.0.0.0 megaphone-default.dev.mozaws.net
 0.0.0.0 megaphone-defaultc.prod.mozaws.net
 0.0.0.0 megaphone.nonprod.cloudops.mozgcp.net
 0.0.0.0 merchant.mozgcp.net
@@ -16577,6 +16589,7 @@
 0.0.0.0 mozorg-stage.dynect.mozilla.net
 0.0.0.0 mozorg.cdn.mozilla.net
 0.0.0.0 mozorg.dynect.mozilla.net
+0.0.0.0 mozphab-ietf.devsvcdev.mozaws.net
 0.0.0.0 mozphab-phabhost-cdn.devsvcprod.mozaws.net
 0.0.0.0 mozphab-phabhost.devsvcdev.mozaws.net
 0.0.0.0 mozphab-phabhost.devsvcprod.mozaws.net
@@ -16755,6 +16768,7 @@
 0.0.0.0 ns2254fi7ln8gt83mt6rv5qmodhuh5ii.mozilla.net
 0.0.0.0 ns4-glb.mozilla.net
 0.0.0.0 nsi36dj5k37e46pq5drai9kqvgktlkoi.mozilla.net
+0.0.0.0 nss-review-cdn.dev.mozaws.net
 0.0.0.0 nss-review.dev.mozaws.net
 0.0.0.0 nt1q9buuab6k7vqda959ogeqrvc583tl.mozilla.net
 0.0.0.0 nt4s2h1rs2bt8ltqegaj9aepokh7iibj.mozilla.net
@@ -17044,6 +17058,8 @@
 0.0.0.0 pnk9lg0eupscsvb6qbiaude54jq2s59g.mozilla.net
 0.0.0.0 po3578dkapf2jb72li4cm4uum9knl98j.mozilla.net
 0.0.0.0 po865ngqbgmm9dqt4n9bvpcns1ltv2fv.mozilla.net
+0.0.0.0 pocket-proxy.prod.ads.prod.webservices.mozgcp.net
+0.0.0.0 pocket-proxy.stage.ads.nonprod.webservices.mozgcp.net
 0.0.0.0 pocket-proxyc.stage.ads.nonprod.webservices.mozgcp.net
 0.0.0.0 pocket-proxym.prod.ads.prod.webservices.mozgcp.net
 0.0.0.0 pocket.bedrock.nonprod.webservices.mozgcp.net
@@ -17199,6 +17215,7 @@
 0.0.0.0 prod.llm-proxy.prod.dataservices.mozgcp.net
 0.0.0.0 prod.mad.prod.webservices.mozgcp.net
 0.0.0.0 prod.mapper.prod.cloudops.mozgcp.net
+0.0.0.0 prod.marketplace.prod.webservices.mozgcp.net
 0.0.0.0 prod.mdn-observatory.mdn.prod.webservices.mozgcp.net
 0.0.0.0 prod.mdn.mozilla.net
 0.0.0.0 prod.mdn.prod.webservices.mozgcp.net
@@ -17660,6 +17677,7 @@
 0.0.0.0 screenshots.dev.mozaws.net
 0.0.0.0 screenshots.stage.mozaws.net
 0.0.0.0 screenshotsc.dev.mozaws.net
+0.0.0.0 screenshotscdn.dev.mozaws.net
 0.0.0.0 screenshotsg.stage.mozaws.net
 0.0.0.0 scstgdkt16cl399edcuaroldqgn16r1b.mozilla.net
 0.0.0.0 sd3p0ve9ndg7bo2ti82tu91ha27jkbu1.mozilla.net
@@ -17698,6 +17716,7 @@
 0.0.0.0 sentry.shared.us-east-1.stage-old.mozaws.net
 0.0.0.0 seorf74tpg7sh3sg2fgg25q026vv0rv5.mozilla.net
 0.0.0.0 server.mozgcp.net
+0.0.0.0 servicebook.dev.mozaws.net
 0.0.0.0 servicebook2.dev.mozaws.net
 0.0.0.0 servicebooka.stage.mozaws.net
 0.0.0.0 services-cdn.dev.mozaws.net
@@ -17835,6 +17854,7 @@
 0.0.0.0 sp8pn560up29vk3gb3tdlhbbgras3naa.mozilla.net
 0.0.0.0 spa0qtsjkpo1r5dgq36iimj6e8e653vv.mozilla.net
 0.0.0.0 spcasj8227pa3pjan2tk7egilesk9bl2.mozilla.net
+0.0.0.0 speaktome.dev.mozaws.net
 0.0.0.0 spebde6sbsjngiqkkmujjmlnso4g2j9c.mozilla.net
 0.0.0.0 sphosfu8uu0mhlgmvot4hi6ujpcfqdl7.mozilla.net
 0.0.0.0 spn991boqv02c7ro54uk2pk6davbaqg8.mozilla.net
@@ -17907,9 +17927,11 @@
 0.0.0.0 stage.autopush.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.backstage.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.balrog.nonprod.cloudops.mozgcp.net
+0.0.0.0 stage.balrog.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.basket.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.birdbox.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.bouncer.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.browser-proxy.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.bugzilla.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.buildhub2.nonprod.cloudops.mozgcp.net
@@ -17953,6 +17975,7 @@
 0.0.0.0 stage.ff-send-internal.nonprod.dataops.mozgcp.net
 0.0.0.0 stage.firefoxmonitor.nonprod.cloudops.mozgcp.net
 0.0.0.0 stage.firefoxprofiler.nonprod.cloudops.mozgcp.net
+0.0.0.0 stage.future.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.fx-enterprise.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.fxa-testing.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.fxa.nonprod.webservices.mozgcp.net
@@ -17961,6 +17984,7 @@
 0.0.0.0 stage.glam.nonprod.dataservices.mozgcp.net
 0.0.0.0 stage.grafana.nonprod.dataops.mozgcp.net
 0.0.0.0 stage.grafana.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.guard.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.guardian.nonprod.cloudops.mozgcp.net
 0.0.0.0 stage.hindsight.nonprod.dataops.mozgcp.net
 0.0.0.0 stage.iam.nonprod.webservices.mozgcp.net
@@ -17975,6 +17999,7 @@
 0.0.0.0 stage.lando.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mad.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mapper.nonprod.cloudops.mozgcp.net
+0.0.0.0 stage.marketplace.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mdn-observatory.mdn.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mdn.mozilla.net
 0.0.0.0 stage.mdn.nonprod.webservices.mozgcp.net
@@ -17982,6 +18007,7 @@
 0.0.0.0 stage.merino.nonprod.cloudops.mozgcp.net
 0.0.0.0 stage.merino.nonprod.sandbox.mozgcp.net
 0.0.0.0 stage.merino.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.metaflow.nonprod.dataservices.mozgcp.net
 0.0.0.0 stage.moderator.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.monitor.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.moz-language-portal.nonprod.webservices.mozgcp.net
@@ -18050,6 +18076,7 @@
 0.0.0.0 stage.trustwerty.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.trustwerty.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.users.fakespot.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.valkyrie.0din.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.vpn-network-benchmark.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.vpn.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.webextstoragesync.nonprod.cloudops.mozgcp.net
@@ -18143,6 +18170,7 @@
 0.0.0.0 statusupdatesg.dev.mozaws.net
 0.0.0.0 stmo.nonprod.dataops.mozgcp.net
 0.0.0.0 stmo.prod.dataops.mozgcp.net
+0.0.0.0 storybook.testpilot.dev.mozaws.net
 0.0.0.0 stt1qrepe0oord8mb314l2m0upie5an4.mozilla.net
 0.0.0.0 stubattribution-cdn-cf.prod.mozaws.net
 0.0.0.0 stubattribution-svc-cdn-geo.prod.mozaws.net
@@ -18179,6 +18207,7 @@
 0.0.0.0 svck.phx1.mozilla.net
 0.0.0.0 sw-delivery-perf.nonprod.webservices.mozgcp.net
 0.0.0.0 swag.mozgcp.net
+0.0.0.0 switchboard-server.dev.mozaws.net
 0.0.0.0 symbolpushe.zlb.phx.mozilla.net
 0.0.0.0 symbols.dev.mozaws.net
 0.0.0.0 symbols.nonprod.webservices.mozgcp.net
@@ -18321,6 +18350,7 @@
 0.0.0.0 tiles.mozgcp.net
 0.0.0.0 tiles.stage.mozaws.net
 0.0.0.0 tilesw.cdn.mozilla.net
+0.0.0.0 tinydoh.dev.mozaws.net
 0.0.0.0 tj3vs4tsorregmjj4rvb35t6vmdtf4gd.mozilla.net
 0.0.0.0 tjn341vuoerfvt25071vd2eo719ao38m.mozilla.net
 0.0.0.0 tjtdb5938odlmq9487cmls00tovohvkf.mozilla.net
@@ -18328,6 +18358,7 @@
 0.0.0.0 tllol732bpvena9oqjuue51d4dfua8nn.mozilla.net
 0.0.0.0 tllqrkiji7t1606vl4tfve5r9t21s3bl.mozilla.net
 0.0.0.0 tls-dev.testapp5.nonprod.sandbox.mozgcp.net
+0.0.0.0 tls-observatory.dev.mozaws.net
 0.0.0.0 tls-observatory.prod.mozaws.net
 0.0.0.0 tlsa9t9eki24jq0imaqrj3osag4l6bck.mozilla.net
 0.0.0.0 tlsobservatory.nonprod.cloudops.mozgcp.net
@@ -18405,7 +18436,6 @@
 0.0.0.0 tvqljjkq9d0gmgtovj41qu5557n4117g.mozilla.net
 0.0.0.0 twitterpartyy.zlb.phx.mozilla.net
 0.0.0.0 u.mozilla.net
-0.0.0.0 u003edetectportal.prod.mozaws.net
 0.0.0.0 u0197e099ap14e4bm4i13mj5a12s7mch.mozilla.net
 0.0.0.0 u0fhhisigfibulqjek69s2am672a4pch.mozilla.net
 0.0.0.0 u1bn0bblu27diq0uurr6lsm3k2kvgcjd.mozilla.net
@@ -18446,6 +18476,7 @@
 0.0.0.0 ud2ivfogf07m0846pocmqcoc5grlf4u6.mozilla.net
 0.0.0.0 udetqrmla5ovpnh1n70322ae8afmcapj.mozilla.net
 0.0.0.0 udlppk1d25sdh5jjcjrbiqhbn565k3qs.mozilla.net
+0.0.0.0 udops.mozgcp.net
 0.0.0.0 ue9cuscjsonlrsn1kqdrn2auho8rj8rk.mozilla.net
 0.0.0.0 uemcn5q9ua3e1nv7f9i3q6t3motrp0cj.mozilla.net
 0.0.0.0 uesmrenag0v5mdehtnp0b5tn2ppfkrch.mozilla.net
@@ -18747,6 +18778,7 @@
 0.0.0.0 webdmz-nat.fw1.untrust.pdx1.mozilla.net
 0.0.0.0 webdmz-nat.fw1.untrust.sfo1.mozilla.net
 0.0.0.0 webextensions-settings.stage.mozaws.net
+0.0.0.0 webextensions.dev.mozaws.net
 0.0.0.0 webextstoragesync.mozgcp.net
 0.0.0.0 webextstoragesync.nonprod.cloudops.mozgcp.net
 0.0.0.0 webextstoragesync.prod.cloudops.mozgcp.net
@@ -19056,7 +19088,6 @@
 0.0.0.0 www.tc-staging.treeherder.nonprod.cloudops.mozgcp.net
 0.0.0.0 www.testrail.stage.mozaws.net
 0.0.0.0 www.tracking-protection.cdn.mozilla.net
-0.0.0.0 www.u003edetectportal.prod.mozaws.net
 0.0.0.0 www.videos-cdn.mozilla.net
 0.0.0.0 www.wifi.mozilla.net
 0.0.0.0 www.yttest.dev.mozaws.net

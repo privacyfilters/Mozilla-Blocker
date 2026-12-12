@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/dnsmasq.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 10 December 2026 08:03:32 UTC
-# Version: 5.0.11
+# Last modified: 12 December 2026 06:02:34 UTC
+# Version: 5.0.13
 # Syntax: DNSMasq
-# Number of entries: 718
+# Number of entries: 719
 #
 # # Mozilla Addons
 server=/addons.mozilla.org/
@@ -753,6 +753,7 @@ local=/orcaready.org/
 local=/soloist.ai/
 local=/subconscious.network/
 local=/tabstack.ai/
+local=/thunderbolt.io/
 # # Firefox Forked browser's tracking urls
 local=/analytics.waterfox.net/
 local=/analyticse.waterfox.net/

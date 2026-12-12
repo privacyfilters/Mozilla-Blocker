@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 10 December 2026 08:03:32 UTC
-# Version: 5.0.11
+# Last modified: 12 December 2026 06:02:34 UTC
+# Version: 5.0.13
 # Syntax: domains (including possible subdomains)
-# Number of entries: 21754
+# Number of entries: 21776
 #
 # DoH canary domain(allowed)
 #use-application-dns.net
@@ -4898,6 +4898,7 @@ easy.timezones.mozilla.org
 easyc.timezones.build.mozilla.org
 easypanel.thunderbird.top
 easypermissionso.nightly.mozilla.org
+easypost.mozmail.com
 eb8ahfh8qn82u87p69al5uocq5107dh3.mozilla.com
 ebanking.vpn.mozilla.org
 ebay.vpn.mozilla.org
@@ -9905,6 +9906,7 @@ smtp.getpocket.com
 smtp.mozilla.com
 smtp.mozilla.org
 smtp.scl3.mozilla.org
+smtp.thundermail.com
 smtp1.mail.mdc1.mozilla.com
 smtp1.mdc1.mozilla.com
 smtp1.mdc2.mozilla.com
@@ -13771,6 +13773,7 @@ assets-stage.mozgcp.net
 assets-stage.mozsocial.nonprod.webservices.mozgcp.net
 assets-stage.moztodon.nonprod.webservices.mozgcp.net
 assets-stage.sumo.nonprod.webservices.mozgcp.net
+assets-stage.tabs.nonprod.webservices.mozgcp.net
 assets-stage.webservices.mozgcp.net
 assets-stagek.sumo.nonprod.webservices.mozgcp.net
 assets-stageq.mozsocial.nonprod.webservices.mozgcp.net
@@ -14264,6 +14267,7 @@ ce13425auoms9fp5ut905ur0v1ucv7t2.mozilla.net
 ce93cvr7ekkh2dumf3ldq2606a70v31j.mozilla.net
 cep.hindsight.nonprod.dataops.mozgcp.net
 cep.hindsight.prod.dataops.mozgcp.net
+cepo.hindsight.prod.dataops.mozgcp.net
 cernilif47l32b69uetuas4iac2dmpn8.mozilla.net
 cert.mozgcp.net
 cf.mozgcp.net
@@ -14274,6 +14278,7 @@ cgmoq7co8fdphdqa9fce3t0t4abu6v6p.mozilla.net
 cgnp7g6s3mlj9gmh70tvb202clg1cg38.mozilla.net
 cgts6p20ht19dlni2r0caagal45c0si8.mozilla.net
 chains.mozgcp.net
+chainsc.webservices.mozgcp.net
 changelog.dev.mozaws.net
 channelserver.mozgcp.net
 channelserver.nonprod.cloudops.mozgcp.net
@@ -14541,6 +14546,7 @@ corpdmz-nat.fw1.untrust.sfo1.mozilla.net
 corpdmz-nat.fw1.untrust.tor1.mozilla.net
 corpm.scl3.mozilla.net
 cosmik.dev.mozaws.net
+coverity.mozgcp.net
 coverity.prod.cloudops.mozgcp.net
 coveritya.mozgcp.net
 coverityg.prod.cloudops.mozgcp.net
@@ -15145,6 +15151,7 @@ europe.webservices.mozgcp.net
 europewest.mozgcp.net
 europewestk.mozgcp.net
 ev20q66g1srt77fskp04bbkc7on4s9eb.mozilla.net
+event-hander.mozgcp.net
 event-hander.prod.sw-delivery-perf.prod.webservices.mozgcp.net
 event-hander.stage.sw-delivery-perf.nonprod.webservices.mozgcp.net
 event-handler.mozgcp.net
@@ -15171,6 +15178,7 @@ eventbrokerw.webservices.mozgcp.net
 events.fakespot.nonprod.webservices.mozgcp.net
 events.fakespot.prod.webservices.mozgcp.net
 events.mozgcp.net
+eventse.fakespot.nonprod.webservices.mozgcp.net
 eventss.fakespot.prod.webservices.mozgcp.net
 evf1jmdhhf51r8t896ebjdq5mqctb4k9.mozilla.net
 evj8kdgl8lu0c72tlr7421ecnh03p8i0.mozilla.net
@@ -15311,6 +15319,7 @@ firefoxcitcc.webservices.mozgcp.net
 firefoxcitcs.taskcluster.prod.cloudops.mozgcp.net
 firefoxmonitor.mozgcp.net
 firefoxmonitor.nonprod.cloudops.mozgcp.net
+firefoxmonitore.webservices.mozgcp.net
 firefoxmonitori.nonprod.cloudops.mozgcp.net
 firefoxprofiler.mozgcp.net
 firefoxprofiler.nonprod.cloudops.mozgcp.net
@@ -15364,6 +15373,7 @@ fuepnbo617r7qcoml70jrn3cd9t3h1lp.mozilla.net
 future.mozgcp.net
 future.nonprod.webservices.mozgcp.net
 future.prod.webservices.mozgcp.net
+future3.nonprod.webservices.mozgcp.net
 futuree.webservices.mozgcp.net
 fuvstrr8hr3sgcjv8h2f2cupkim3o2iq.mozilla.net
 fvauhl817bdgerd7g7lndj5qh2asj445.mozilla.net
@@ -15653,6 +15663,7 @@ gw-payments-next.prod.fxa.prod.webservices.mozgcp.net
 gw-profile.prod.fxa.prod.webservices.mozgcp.net
 gw.dev.bugzilla.nonprod.webservices.mozgcp.net
 gw.mozgcp.net
+gw.prod.bugzilla.prod.webservices.mozgcp.net
 gw.stage.bugzilla.nonprod.webservices.mozgcp.net
 h00mrovbd4lm3akns91qmhcu6964r8ih.mozilla.net
 h0aufgld6ctrdhmis5qss6k1fogp3qal.mozilla.net
@@ -16527,6 +16538,7 @@ mhk7vkcssiv3dd224rtsokt202un768s.mozilla.net
 mi7upf5bkscier8qlf7lo7ne4ohsqcfc.mozilla.net
 minq.dev.mozaws.net
 minqe.dev.mozaws.net
+mirror.mozgcp.net
 mjbd1ihj2rlurqi7lnt9o0ml125kfd42.mozilla.net
 mjggoqa489lvt8r88m65p7m35pte6fa0.mozilla.net
 mk9885m64er1jut7oohng5r86ajh2be8.mozilla.net
@@ -16906,6 +16918,7 @@ or1a1g3s3hgejv150mrfcdspiqaobmra.mozilla.net
 orbit-api.fakespot.nonprod.webservices.mozgcp.net
 orbit-ml-api.fakespot.nonprod.webservices.mozgcp.net
 orbit-ml-front-api.fakespot.nonprod.webservices.mozgcp.net
+orbit-ml-front-api.fakespot.prod.webservices.mozgcp.net
 orbit.mozilla.net
 oremj.dev.mozaws.net
 orgorg.mozilla.net
@@ -17562,6 +17575,7 @@ remote-settings.mozgcp.net
 remote-settings.nonprod.webservices.mozgcp.net
 remote-settings.prod.webservices.mozgcp.net
 remote-settings.stage.mozaws.net
+reports.nonprod.dataops.mozgcp.net
 repository.mozgcp.net
 repository.prod.productdelivery.prod.webservices.mozgcp.net
 repository.stage.productdelivery.nonprod.webservices.mozgcp.net
@@ -17998,7 +18012,9 @@ stage.iprepd.nonprod.cloudops.mozgcp.net
 stage.jbi.nonprod.cloudops.mozgcp.net
 stage.jbi.nonprod.webservices.mozgcp.net
 stage.kinto.nonprod.cloudops.mozgcp.net
+stage.lando.nonprod.cloudops.mozgcp.net
 stage.lando.nonprod.webservices.mozgcp.net
+stage.llm-proxy.nonprod.dataservices.mozgcp.net
 stage.mad.nonprod.webservices.mozgcp.net
 stage.mapper.nonprod.cloudops.mozgcp.net
 stage.marketplace.nonprod.webservices.mozgcp.net
@@ -18263,6 +18279,7 @@ taq5qjjr3gveulcdargipu4go9dv2ac3.mozilla.net
 taskcluster.net
 taskcluster.nonprod.cloudops.mozgcp.net
 taskcluster.prod.cloudops.mozgcp.net
+tasks.taskcluster.net
 tbg9u91n5fnp7uapu133ak5ts9vs92mb.mozilla.net
 tbk6lb6la44b5n9abslau0dfft0b30im.mozilla.net
 tc-staging.treeherder.nonprod.cloudops.mozgcp.net
@@ -18377,6 +18394,7 @@ tojsdqmtds0h1gdvn149tlkokj81dqej.mozilla.net
 token.stage.mozaws.net
 tokenc.stage.mozaws.net
 tokenserver.dev.fx-enterprise.nonprod.webservices.mozgcp.net
+tokenserver.mozgcp.net
 tokenserver.nonprod.cloudops.mozgcp.net
 tokenserver.prod.cloudops.mozgcp.net
 tokenserver.prod.fx-enterprise.prod.webservices.mozgcp.net
@@ -18796,6 +18814,7 @@ webservicescloudops.mozgcp.net
 webservicesg.argocd.global.mozgcp.net
 webservicesm.mozgcp.net
 website.assets-mozilla-net.prod.webservices.mozgcp.net
+website.mdn.prod.webservices.mozgcp.net
 website.publicsuffix.prod.webservices.mozgcp.net
 websocktunnel-communitytc.taskcluster.prod.cloudops.mozgcp.net
 websocktunnel-firefoxcitc.taskcluster.prod.cloudops.mozgcp.net
@@ -18903,6 +18922,7 @@ www.conserver1.untrust.pdx1.mozilla.net
 www.conserver1.untrust.yvr1.mozilla.net
 www.contile-dev.topsites.nonprod.cloudops.mozgcp.net
 www.contile-images-dev.topsites.nonprod.cloudops.mozgcp.net
+www.contile-images-prod.topsites.prod.cloudops.mozgcp.net
 www.contile-images-stage.topsites.nonprod.cloudops.mozgcp.net
 www.contile-prod.topsites.prod.cloudops.mozgcp.net
 www.contile-stage.topsites.nonprod.cloudops.mozgcp.net
@@ -20717,6 +20737,7 @@ prometheus.monitoring.load-test-salmoneus.api.divviup.org
 prometheus.monitoring.load-test-sisyphus.api.divviup.org
 prometheus.monitoring.staging-dap-04.api.divviup.org
 prometheus.monitoring.staging-dap-09-1.api.divviup.org
+prospereuolipaffi.tb.pro
 staging-byoh.api.divviup.org
 staging-dap-04.api.divviup.org
 staging-dap-07-byoh.api.divviup.org
@@ -20959,6 +20980,7 @@ stage.tb.pro
 status.tb.pro
 subconscious.network
 tabstack.ai
+thunderbolt.io
 webmail.thundermail.com
 wildcard.tb.pro
 wsmail.thundermail.com

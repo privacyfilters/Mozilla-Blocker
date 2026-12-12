@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 10 December 2026 08:03:32 UTC
-! Version: 5.0.11
+! Last modified: 12 December 2026 06:02:34 UTC
+! Version: 5.0.13
 ! Syntax: Adblock
-! Number of entries: 717
+! Number of entries: 718
 !
 !!! Potential Urls to Allow for Extensions, Extenstion Updates & Account to work
 @@||addons.mozilla.org^
@@ -530,6 +530,7 @@
 ||soloist.ai^
 ||subconscious.network^
 ||tabstack.ai^
+||thunderbolt.io^
 !!! Firefox Forked browser's tracking urls
 ||analytics.waterfox.net^
 ||analyticse.waterfox.net^

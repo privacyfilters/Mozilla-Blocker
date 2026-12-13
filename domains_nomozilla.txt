@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 12 December 2026 06:02:34 UTC
-# Version: 5.0.13
+# Last modified: 12 December 2026 22:59:45 UTC
+# Version: 5.0.14
 # Syntax: domains (including possible subdomains)
-# Number of entries: 21810
+# Number of entries: 21818
 #
 # # Global rules
 mozilla.com
@@ -14288,6 +14288,7 @@ chef.mozgcp.net
 china-start.mozilla.net
 chronicle.dev.mozaws.net
 chtvojo5583v4n4etknt2t2pk3erkv5g.mozilla.net
+ci.mozgcp.net
 cicd-demos.nonprod.sandbox.mozgcp.net
 cikoj9tbjhifrajhll2322938e55pm03.mozilla.net
 cinder.mozgcp.net
@@ -14377,6 +14378,7 @@ cloudopsb.mozgcp.net
 cm-bridge.mozgcp.net
 cm-bridge.prod.cinder.prod.webservices.mozgcp.net
 cm-bridge.stage.cinder.nonprod.webservices.mozgcp.net
+cm-bridge.webservices.mozgcp.net
 cm-bridge7.mozgcp.net
 cm-bridgem.prod.cinder.prod.webservices.mozgcp.net
 cm-bridgew.stage.cinder.nonprod.webservices.mozgcp.net
@@ -15186,6 +15188,7 @@ examples.mozgcp.net
 examples.webservices.mozgcp.net
 experimenter-stage.nonprod.webservices.mozgcp.net
 experimenter.mozgcp.net
+experimenter.nonprod.dataops.mozgcp.net
 experimenter.nonprod.webservices.mozgcp.net
 experimenter.prod.dataops.mozgcp.net
 experimenter.prod.webservices.mozgcp.net
@@ -15548,6 +15551,7 @@ gl38lu5pqgo7h993l4oc7tk35cr71v9m.mozilla.net
 glam-dev.bespoke.nonprod.dataops.mozgcp.net
 glam-dev.mozgcp.net
 glam-dev7.mozgcp.net
+glam-deve.bespoke.nonprod.dataops.mozgcp.net
 glam-prod.mozgcp.net
 glam-prod.webservices.mozgcp.net
 glam-prods.mozgcp.net
@@ -17134,6 +17138,7 @@ prod-cdn.normandy.prod.cloudops.mozgcp.net
 prod-cdn.sumo.mozilla.net
 prod-classifyclient.mozgcp.net
 prod-classifyclient.normandy.prod.cloudops.mozgcp.net
+prod-classifyclientm.normandy.prod.cloudops.mozgcp.net
 prod-frame.iodide.prod.dataops.mozgcp.net
 prod-games-particle.merino.prod.webservices.mozgcp.net
 prod-images.merino.prod.webservices.mozgcp.net
@@ -17330,6 +17335,7 @@ prodk.rally-web.prod.dataops.mozgcp.net
 prodm.guard.fakespot.prod.webservices.mozgcp.net
 prodm.iprepd.prod.cloudops.mozgcp.net
 prodm.mapper.prod.cloudops.mozgcp.net
+prodm.observatory.mdn.prod.webservices.mozgcp.net
 prodpy-images.merino.prod.cloudops.mozgcp.net
 prodpy.merino.prod.cloudops.mozgcp.net
 prodpyq.merino.prod.cloudops.mozgcp.net
@@ -18845,6 +18851,7 @@ wptm.stage.mozaws.net
 writer.dev.remote-settings.nonprod.webservices.mozgcp.net
 writer.prod.remote-settings.prod.webservices.mozgcp.net
 writer.stage.remote-settings.nonprod.webservices.mozgcp.net
+ws-sub.communitytc.taskcluster.prod.cloudops.mozgcp.net
 ws-sub.firefoxcitc.taskcluster.prod.cloudops.mozgcp.net
 ws-sub.stage.taskcluster.nonprod.cloudops.mozgcp.net
 ws.dev.0din.nonprod.webservices.mozgcp.net
@@ -18886,6 +18893,7 @@ www.av-nat.fw1.untrust.ber3.mozilla.net
 www.av-nat.fw1.untrust.mtv2.mozilla.net
 www.av-nat.fw1.untrust.sfo1.mozilla.net
 www.balrog-cloudfront.prod.mozaws.net
+www.bmoattachments.dev.bugzilla.nonprod.webservices.mozgcp.net
 www.border1.mtv2.mozilla.net
 www.bouncer-bouncer-elb.prod.mozaws.net
 www.bouncer-bouncer.prod.mozaws.net

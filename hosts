@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 12 December 2026 22:59:45 UTC
-# Version: 5.0.14
+# Last modified: 13 December 2026 23:04:31 UTC
+# Version: 5.0.15
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21784
+# Number of entries: 21790
 #
 # DoH canary domain(allowed)
 #0.0.0.0 use-application-dns.net
@@ -15176,6 +15176,7 @@
 0.0.0.0 eventbroker.fxa.prod.webservices.mozgcp.net
 0.0.0.0 eventbroker.mozgcp.net
 0.0.0.0 eventbroker.stage.fxa.nonprod.webservices.mozgcp.net
+0.0.0.0 eventbrokera.stage.fxa.nonprod.webservices.mozgcp.net
 0.0.0.0 eventbrokerw.webservices.mozgcp.net
 0.0.0.0 events.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 events.fakespot.prod.webservices.mozgcp.net
@@ -15500,6 +15501,7 @@
 0.0.0.0 gcf6r00luhbmm74464r5r246i7fon6b9.mozilla.net
 0.0.0.0 gcnikugo3c5ehqsfd80bfb2fmrrvm8e0.mozilla.net
 0.0.0.0 gcppoc.mozaws.net
+0.0.0.0 gcs.mozgcp.net
 0.0.0.0 gcs.send.nonprod.cloudops.mozgcp.net
 0.0.0.0 gcs1.webservices.mozgcp.net
 0.0.0.0 gcss.nonprod.webservices.mozgcp.net
@@ -15569,6 +15571,7 @@
 0.0.0.0 glam.prod.dataservices.mozgcp.net
 0.0.0.0 glam.production.dataops.mozgcp.net
 0.0.0.0 glam.services.mozaws.net
+0.0.0.0 glam.webservices.mozgcp.net
 0.0.0.0 glam3.prod.dataops.mozgcp.net
 0.0.0.0 glam5.nonprod.dataops.mozgcp.net
 0.0.0.0 glb.mozilla.net
@@ -16620,6 +16623,7 @@
 0.0.0.0 mozsoc-accts.prod.webservices.mozgcp.net
 0.0.0.0 mozsoc-ml.nonprod.dataservices.mozgcp.net
 0.0.0.0 mozsoc-router.nonprod.webservices.mozgcp.net
+0.0.0.0 mozsoc-router.prod.webservices.mozgcp.net
 0.0.0.0 mozsocial.prod.webservices.mozgcp.net
 0.0.0.0 mozstumbler-crashes.dev.mozaws.net
 0.0.0.0 mozstumbler-crasheso.dev.mozaws.net
@@ -18230,6 +18234,7 @@
 0.0.0.0 svc.phx1.mozilla.net
 0.0.0.0 svck.phx1.mozilla.net
 0.0.0.0 sw-delivery-perf.nonprod.webservices.mozgcp.net
+0.0.0.0 sw-delivery-perf.prod.webservices.mozgcp.net
 0.0.0.0 swag.mozgcp.net
 0.0.0.0 switchboard-server.dev.mozaws.net
 0.0.0.0 symbolpushe.zlb.phx.mozilla.net
@@ -18596,6 +18601,7 @@
 0.0.0.0 user-media-prod-cdn.itsre-sumo.mozilla.net
 0.0.0.0 user-media-prod-cdni.itsre-sumo.mozilla.net
 0.0.0.0 user-media-stage-cdnk.itsre-sumo.mozilla.net
+0.0.0.0 users-api.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 users.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 users.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 usq563ad0iqgard0toolf7g8mhj7dan6.mozilla.net

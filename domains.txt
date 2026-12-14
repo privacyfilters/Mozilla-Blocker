@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 12 December 2026 22:59:45 UTC
-# Version: 5.0.14
+# Last modified: 13 December 2026 23:04:31 UTC
+# Version: 5.0.15
 # Syntax: domains (including possible subdomains)
-# Number of entries: 21784
+# Number of entries: 21790
 #
 # DoH canary domain(allowed)
 #use-application-dns.net
@@ -15176,6 +15176,7 @@ eventbroker-stagee.mozgcp.net
 eventbroker.fxa.prod.webservices.mozgcp.net
 eventbroker.mozgcp.net
 eventbroker.stage.fxa.nonprod.webservices.mozgcp.net
+eventbrokera.stage.fxa.nonprod.webservices.mozgcp.net
 eventbrokerw.webservices.mozgcp.net
 events.fakespot.nonprod.webservices.mozgcp.net
 events.fakespot.prod.webservices.mozgcp.net
@@ -15500,6 +15501,7 @@ gbfghj2dajpiliu3s1c48unuipeu0v2b.mozilla.net
 gcf6r00luhbmm74464r5r246i7fon6b9.mozilla.net
 gcnikugo3c5ehqsfd80bfb2fmrrvm8e0.mozilla.net
 gcppoc.mozaws.net
+gcs.mozgcp.net
 gcs.send.nonprod.cloudops.mozgcp.net
 gcs1.webservices.mozgcp.net
 gcss.nonprod.webservices.mozgcp.net
@@ -15569,6 +15571,7 @@ glam.prod.dataops.mozgcp.net
 glam.prod.dataservices.mozgcp.net
 glam.production.dataops.mozgcp.net
 glam.services.mozaws.net
+glam.webservices.mozgcp.net
 glam3.prod.dataops.mozgcp.net
 glam5.nonprod.dataops.mozgcp.net
 glb.mozilla.net
@@ -16620,6 +16623,7 @@ mozsoc-accts.nonprod.webservices.mozgcp.net
 mozsoc-accts.prod.webservices.mozgcp.net
 mozsoc-ml.nonprod.dataservices.mozgcp.net
 mozsoc-router.nonprod.webservices.mozgcp.net
+mozsoc-router.prod.webservices.mozgcp.net
 mozsocial.prod.webservices.mozgcp.net
 mozstumbler-crashes.dev.mozaws.net
 mozstumbler-crasheso.dev.mozaws.net
@@ -18230,6 +18234,7 @@ svc.mozgcp.net
 svc.phx1.mozilla.net
 svck.phx1.mozilla.net
 sw-delivery-perf.nonprod.webservices.mozgcp.net
+sw-delivery-perf.prod.webservices.mozgcp.net
 swag.mozgcp.net
 switchboard-server.dev.mozaws.net
 symbolpushe.zlb.phx.mozilla.net
@@ -18596,6 +18601,7 @@ use1s.aws.mozilla.net
 user-media-prod-cdn.itsre-sumo.mozilla.net
 user-media-prod-cdni.itsre-sumo.mozilla.net
 user-media-stage-cdnk.itsre-sumo.mozilla.net
+users-api.fakespot.nonprod.webservices.mozgcp.net
 users.fakespot.nonprod.webservices.mozgcp.net
 users.fakespot.prod.webservices.mozgcp.net
 usq563ad0iqgard0toolf7g8mhj7dan6.mozilla.net

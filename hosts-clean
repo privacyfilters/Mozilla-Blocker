@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts-clean
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 15 December 2026 10:13:15 UTC
-# Version: 5.0.16
+# Last modified: 15 December 2026 18:01:09 UTC
+# Version: 5.0.17
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21799
+# Number of entries: 21800
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 #0.0.0.0 addons.mozilla.org
@@ -6207,6 +6207,7 @@
 0.0.0.0 getpocket.dev
 0.0.0.0 getpocketvault.com
 0.0.0.0 getter9.mozilla.com
+0.0.0.0 getthunderbird.com
 0.0.0.0 gfbmptp18lg81vufu9r025gdp725ap7g.mozilla.com
 0.0.0.0 gfs1.rally.mozilla.org
 0.0.0.0 gfxi.planet.mozilla.org

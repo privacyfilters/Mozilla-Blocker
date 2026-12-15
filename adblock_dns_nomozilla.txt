@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns_nomozilla.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 15 December 2026 10:13:15 UTC
-! Version: 5.0.16
+! Last modified: 15 December 2026 18:01:09 UTC
+! Version: 5.0.17
 ! Syntax: Adblock
-! Number of entries: 676
+! Number of entries: 677
 !
 !!! Global rules
 ||mozilla.com*^
@@ -166,6 +166,7 @@
 ||getpocket.com^
 ||getpocket.dev^
 ||getpocketvault.com^
+||getthunderbird.com^
 ||googlecn-firefox.cn^
 ||hubs-platform.com^
 ||hubs-platform.net^

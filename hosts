@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 13 December 2026 23:04:31 UTC
-# Version: 5.0.15
+# Last modified: 15 December 2026 10:13:15 UTC
+# Version: 5.0.16
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21790
+# Number of entries: 21799
 #
 # DoH canary domain(allowed)
 #0.0.0.0 use-application-dns.net
@@ -14140,6 +14140,7 @@
 0.0.0.0 bugzillaw.mozgcp.net
 0.0.0.0 bugzillay.3crowd.mozilla.net
 0.0.0.0 buildhub2.mozgcp.net
+0.0.0.0 buildhub2.nonprod.cloudops.mozgcp.net
 0.0.0.0 buildhub2.prod.cloudops.mozgcp.net
 0.0.0.0 buildhub2.webservices.mozgcp.net
 0.0.0.0 buildhub2a.prod.cloudops.mozgcp.net
@@ -14250,6 +14251,7 @@
 0.0.0.0 cdn3.mozilla.net
 0.0.0.0 cdn4.mozilla.net
 0.0.0.0 cdn47.mozilla.net
+0.0.0.0 cdn5.mci.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 cdn57.mozilla.net
 0.0.0.0 cdn6.mozilla.net
 0.0.0.0 cdn67.mozilla.net
@@ -14366,6 +14368,7 @@
 0.0.0.0 cloud.mozgcp.net
 0.0.0.0 cloudapp.mozgcp.net
 0.0.0.0 cloudappg.mozgcp.net
+0.0.0.0 cloudcdn.mozgcp.net
 0.0.0.0 cloudcdn.prod.productdelivery.prod.webservices.mozgcp.net
 0.0.0.0 cloudcdn.stage.productdelivery.nonprod.webservices.mozgcp.net
 0.0.0.0 cloudcdn.webservices.mozgcp.net
@@ -14390,6 +14393,7 @@
 0.0.0.0 cms.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 cms.bedrock.prod.webservices.mozgcp.net
 0.0.0.0 cms.mozgcp.net
+0.0.0.0 cms.springfield.nonprod.webservices.mozgcp.net
 0.0.0.0 cn3sqmbld1hejtvbjb1gfdlgrbsfpvnl.mozilla.net
 0.0.0.0 cnn1v3ah0jv6n2uilcl9vfr7j5buhuth.mozilla.net
 0.0.0.0 cnpfagfs3on6kkggeb2lh2qhkvnot6n3.mozilla.net
@@ -15534,6 +15538,7 @@
 0.0.0.0 gh.mozgcp.net
 0.0.0.0 gh7kjqbleg05i98iptj3qb5svp6hkb04.mozilla.net
 0.0.0.0 ghp.mozgcp.net
+0.0.0.0 ghpi.webservices.mozgcp.net
 0.0.0.0 gipvdflo53bbjk01jj5apfnrnia45qdu.mozilla.net
 0.0.0.0 gist.mozgcp.net
 0.0.0.0 git-hg-sync.nonprod.webservices.mozgcp.net
@@ -15642,6 +15647,7 @@
 0.0.0.0 guardian.nonprod.cloudops.mozgcp.net
 0.0.0.0 guardian.webservices.mozgcp.net
 0.0.0.0 guardiana.prod.cloudops.mozgcp.net
+0.0.0.0 guardiang.mozgcp.net
 0.0.0.0 guardiano.nonprod.cloudops.mozgcp.net
 0.0.0.0 guardq.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 guest-nat.fw1.untrust.ber3.mozilla.net
@@ -16720,6 +16726,7 @@
 0.0.0.0 ng14u86i875q6rudpsbj7c0a471q1921.mozilla.net
 0.0.0.0 ngcc3ee133gdip6jc0u66j1ng8pqrttj.mozilla.net
 0.0.0.0 nginx.bedrock.nonprod.webservices.mozgcp.net
+0.0.0.0 nginx.bedrock.prod.webservices.mozgcp.net
 0.0.0.0 nginx.eu.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 nginx.eu.bedrock.prod.webservices.mozgcp.net
 0.0.0.0 ngkdbj2r4qkthqdci9vqlg5kp0cduq8n.mozilla.net
@@ -17132,6 +17139,7 @@
 0.0.0.0 private.tpe1.mozilla.net
 0.0.0.0 private.yvr1.mozilla.net
 0.0.0.0 prmc1pocic55060qmpqv42ee30t8vj6e.mozilla.net
+0.0.0.0 probe-scraper.nonprod.dataops.mozgcp.net
 0.0.0.0 probe-scraper.prod.dataops.mozgcp.net
 0.0.0.0 probe-search.nonprod.dataops.mozgcp.net
 0.0.0.0 probedict-prod.bespoke.prod.dataops.mozgcp.net
@@ -19072,6 +19080,7 @@
 0.0.0.0 www.prod.balrog.prod.cloudops.mozgcp.net
 0.0.0.0 www.prod.content-signature-chains.prod.webservices.mozgcp.net
 0.0.0.0 www.prod.firefoxprofiler.prod.cloudops.mozgcp.net
+0.0.0.0 www.prod.go-mozilla-org.prod.cloudops.mozgcp.net
 0.0.0.0 www.prod.iodide.prod.dataops.mozgcp.net
 0.0.0.0 www.prod.iprepd.prod.cloudops.mozgcp.net
 0.0.0.0 www.prod.jbi.prod.cloudops.mozgcp.net

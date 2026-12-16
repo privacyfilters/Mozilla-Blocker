@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 15 December 2026 18:01:09 UTC
-# Version: 5.0.17
+# Last modified: 16 December 2026 03:45:54 UTC
+# Version: 5.0.18
 # Syntax: domains (including possible subdomains)
-# Number of entries: 21800
+# Number of entries: 21810
 #
 # DoH canary domain(allowed)
 #use-application-dns.net
@@ -13600,6 +13600,7 @@ ap2g.untrust.phx1.mozilla.net
 ap3.untrust.phx1.mozilla.net
 ap3o.untrust.phx1.mozilla.net
 ap4.untrust.phx1.mozilla.net
+apac.mozgcp.net
 apache.mozgcp.net
 api-accounts-dev.stage.mozaws.net
 api-accounts.mozgcp.net
@@ -14231,6 +14232,7 @@ cdn-uswest.mozilla.net
 cdn.bedrock.nonprod.webservices.mozgcp.net
 cdn.geo.bedrock.nonprod.webservices.mozgcp.net
 cdn.mdn.mozilla.net
+cdn.mozgcp.net
 cdn.mozilla.net
 cdn.nginx.bedrock.nonprod.webservices.mozgcp.net
 cdn.nginx.bedrock.prod.webservices.mozgcp.net
@@ -14705,6 +14707,7 @@ detectportal.prod.cloudops.mozgcp.net
 detectportal.prod.mozaws.net
 detectportala.prod.cloudops.mozgcp.net
 detectportalw.prod.mozaws.net
+dev-2.cicd-demos.nonprod.sandbox.mozgcp.net
 dev-admin.mozgcp.net
 dev-admin.normandy.nonprod.cloudops.mozgcp.net
 dev-admini.webservices.mozgcp.net
@@ -15472,6 +15475,7 @@ fxos.cdn.mozilla.net
 fxprivaterelay.mozgcp.net
 fxprivaterelay.nonprod.cloudops.mozgcp.net
 fxprivaterelay.nonprod.webservices.mozgcp.net
+fxprivaterelayi.nonprod.cloudops.mozgcp.net
 fxprivaterelayy.cloudops.mozgcp.net
 fxtest.jenkins.stage.mozaws.net
 fxtestpreprodo.jenkins.stage.mozaws.net
@@ -15553,6 +15557,7 @@ gjv5er4f6f4t65opqa16oe7fi22kufpi.mozilla.net
 gk3bb152r851o0o9r1gkm4f7at59ces2.mozilla.net
 gk6t4dj44na9sj6jobrisccfdkl9loud.mozilla.net
 gkegw.mozgcp.net
+gkegw3.mozgcp.net
 gkegw7.prod.ads.prod.webservices.mozgcp.net
 gken161b4apv72hmjbk3k540jj0sulhq.mozilla.net
 gkeyw.prod.ads.prod.webservices.mozgcp.net
@@ -15596,6 +15601,7 @@ gnmuvl4g64ovl8jjlefcl1sf3gfkc6c0.mozilla.net
 go-mozilla-org.mozgcp.net
 go-mozilla-org.prod.cloudops.mozgcp.net
 go-mozilla-org.webservices.mozgcp.net
+go.cloudops.mozgcp.net
 go.gourl.prod.dataops.mozgcp.net
 go.mozgcp.net
 goampc0pdu27r5uol64r9fep731ss038.mozilla.net
@@ -17227,6 +17233,7 @@ prod.firefoxprofiler.prod.cloudops.mozgcp.net
 prod.future.prod.webservices.mozgcp.net
 prod.fx-enterprise.prod.webservices.mozgcp.net
 prod.fxa-testing.prod.webservices.mozgcp.net
+prod.fxa.prod.webservices.mozgcp.net
 prod.glam.prod.dataops.mozgcp.net
 prod.glam.prod.dataservices.mozgcp.net
 prod.go-mozilla-org.prod.cloudops.mozgcp.net
@@ -17246,6 +17253,7 @@ prod.kinto.prod.cloudops.mozgcp.net
 prod.lando.prod.cloudops.mozgcp.net
 prod.lando.prod.webservices.mozgcp.net
 prod.llm-proxy.prod.dataservices.mozgcp.net
+prod.loki.0din.prod.webservices.mozgcp.net
 prod.mad.prod.webservices.mozgcp.net
 prod.mapper.prod.cloudops.mozgcp.net
 prod.marketplace.prod.webservices.mozgcp.net
@@ -18081,6 +18089,7 @@ stage.reliost.nonprod.webservices.mozgcp.net
 stage.remote-settings.nonprod.webservices.mozgcp.net
 stage.rockproxy.fakespot.nonprod.webservices.mozgcp.net
 stage.scanner.0din.nonprod.webservices.mozgcp.net
+stage.schema-catalog.tabs.nonprod.webservices.mozgcp.net
 stage.scrape.mozsoc-ml.nonprod.dataservices.mozgcp.net
 stage.send.nonprod.cloudops.mozgcp.net
 stage.sentry.nonprod.cloudops.mozgcp.net
@@ -18162,6 +18171,7 @@ stages.channelserver.nonprod.cloudops.mozgcp.net
 stages.cms.bedrock.nonprod.webservices.mozgcp.net
 stages.common-voice.nonprod.webservices.mozgcp.net
 stages.hindsight.nonprod.dataops.mozgcp.net
+stages.youtube-test.nonprod.webservices.mozgcp.net
 stageu.autograph.services.mozaws.net
 stageu.fxprivaterelay.nonprod.cloudops.mozgcp.net
 stageu.normandy.nonprod.cloudops.mozgcp.net

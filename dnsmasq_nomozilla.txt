@@ -4,8 +4,8 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/dnsmasq_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 15 December 2026 18:01:09 UTC
-# Version: 5.0.17
+# Last modified: 16 December 2026 03:45:54 UTC
+# Version: 5.0.18
 # Syntax: DNSMasq
 # Number of entries: 678
 #

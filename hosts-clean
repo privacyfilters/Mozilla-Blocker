@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts-clean
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 16 December 2026 03:45:55 UTC
-# Version: 5.0.18
+# Last modified: 19 December 2026 23:04:39 UTC
+# Version: 5.0.21
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21810
+# Number of entries: 21822
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 #0.0.0.0 addons.mozilla.org
@@ -13621,6 +13621,7 @@
 0.0.0.0 api.lando.devsvcprod.mozaws.net
 0.0.0.0 api.lando.devsvcstage.mozaws.net
 0.0.0.0 api.lando.prod.cloudops.mozgcp.net
+0.0.0.0 api.mozgcp.net
 0.0.0.0 api.mozilla.net
 0.0.0.0 api.private.dev.lando.nonprod.cloudops.mozgcp.net
 0.0.0.0 api.private.lando.prod.cloudops.mozgcp.net
@@ -13758,6 +13759,7 @@
 0.0.0.0 assets-devw.sumo.nonprod.webservices.mozgcp.net
 0.0.0.0 assets-mozilla-net.mozgcp.net
 0.0.0.0 assets-mozilla-net.prod.webservices.mozgcp.net
+0.0.0.0 assets-mozilla-netg.mozgcp.net
 0.0.0.0 assets-prod.mozgcp.net
 0.0.0.0 assets-prod.mozsocial.prod.webservices.mozgcp.net
 0.0.0.0 assets-prod.moztodon.prod.webservices.mozgcp.net
@@ -14499,6 +14501,7 @@
 0.0.0.0 contextual-ai.mozilla.net
 0.0.0.0 contile-dev.mozgcp.net
 0.0.0.0 contile-dev.topsites.nonprod.cloudops.mozgcp.net
+0.0.0.0 contile-devc.webservices.mozgcp.net
 0.0.0.0 contile-devg.cloudops.mozgcp.net
 0.0.0.0 contile-devu.mozgcp.net
 0.0.0.0 contile-images-dev.mozgcp.net
@@ -14723,6 +14726,7 @@
 0.0.0.0 dev-dbm.webservices.mozgcp.net
 0.0.0.0 dev-experiments.mozilla.net
 0.0.0.0 dev-fastly.firefoxprofiler.nonprod.cloudops.mozgcp.net
+0.0.0.0 dev-lb.testapp4.nonprod.sandbox.mozgcp.net
 0.0.0.0 dev-old.mozaws.net
 0.0.0.0 dev-old5.mozaws.net
 0.0.0.0 dev-tokenserver.sync.nonprod.webservices.mozgcp.net
@@ -14764,6 +14768,7 @@
 0.0.0.0 dev.events.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.experimenter.nonprod.dataops.mozgcp.net
 0.0.0.0 dev.firefoxprofiler.nonprod.cloudops.mozgcp.net
+0.0.0.0 dev.foofrix.perf-agents.nonprod.aiservices.mozgcp.net
 0.0.0.0 dev.future.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.fx-enterprise.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.fxa-testing.nonprod.webservices.mozgcp.net
@@ -16523,6 +16528,7 @@
 0.0.0.0 megaphone-default.dev.mozaws.net
 0.0.0.0 megaphone-defaultc.prod.mozaws.net
 0.0.0.0 megaphone.nonprod.cloudops.mozgcp.net
+0.0.0.0 megaphone.prod.cloudops.mozgcp.net
 0.0.0.0 merchant.mozgcp.net
 0.0.0.0 merino.mozgcp.net
 0.0.0.0 merino.nonprod.cloudops.mozgcp.net
@@ -16635,6 +16641,7 @@
 0.0.0.0 mozsoc-ml.nonprod.dataservices.mozgcp.net
 0.0.0.0 mozsoc-router.nonprod.webservices.mozgcp.net
 0.0.0.0 mozsoc-router.prod.webservices.mozgcp.net
+0.0.0.0 mozsocial.nonprod.webservices.mozgcp.net
 0.0.0.0 mozsocial.prod.webservices.mozgcp.net
 0.0.0.0 mozstumbler-crashes.dev.mozaws.net
 0.0.0.0 mozstumbler-crasheso.dev.mozaws.net
@@ -17228,6 +17235,7 @@
 0.0.0.0 prod.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 prod.firefoxmonitor.prod.cloudops.mozgcp.net
 0.0.0.0 prod.firefoxprofiler.prod.cloudops.mozgcp.net
+0.0.0.0 prod.foofrix.perf-agents.prod.aiservices.mozgcp.net
 0.0.0.0 prod.future.prod.webservices.mozgcp.net
 0.0.0.0 prod.fx-enterprise.prod.webservices.mozgcp.net
 0.0.0.0 prod.fxa-testing.prod.webservices.mozgcp.net
@@ -17386,6 +17394,7 @@
 0.0.0.0 prody.topsites.prod.cloudops.mozgcp.net
 0.0.0.0 profile-stage.mozgcp.net
 0.0.0.0 profile.fxa.prod.webservices.mozgcp.net
+0.0.0.0 profile.stage.fxa.nonprod.webservices.mozgcp.net
 0.0.0.0 profile.stage.mozaws.net
 0.0.0.0 promo.mozgcp.net
 0.0.0.0 protectiooni.cdn4.mozilla.net
@@ -18257,6 +18266,7 @@
 0.0.0.0 symbolpushe.zlb.phx.mozilla.net
 0.0.0.0 symbols.dev.mozaws.net
 0.0.0.0 symbols.nonprod.webservices.mozgcp.net
+0.0.0.0 symbols.prod.webservices.mozgcp.net
 0.0.0.0 symbols.stage.mozaws.net
 0.0.0.0 sync.dev.fx-enterprise.nonprod.webservices.mozgcp.net
 0.0.0.0 sync.nonprod.cloudops.mozgcp.net
@@ -18841,6 +18851,7 @@
 0.0.0.0 webservices.webservices.mozgcp.net
 0.0.0.0 webservicescloudops.mozgcp.net
 0.0.0.0 webservicesg.argocd.global.mozgcp.net
+0.0.0.0 webservicesk.atlantis.global.mozgcp.net
 0.0.0.0 webservicesm.mozgcp.net
 0.0.0.0 website.assets-mozilla-net.prod.webservices.mozgcp.net
 0.0.0.0 website.mdn.prod.webservices.mozgcp.net
@@ -18850,6 +18861,7 @@
 0.0.0.0 websocktunnel-stage.taskcluster.nonprod.cloudops.mozgcp.net
 0.0.0.0 websre.atlantis.global.mozgcp.net
 0.0.0.0 websre.mozgcp.net
+0.0.0.0 websreo.atlantis.global.mozgcp.net
 0.0.0.0 weighted-autoendpoint.prod.mozaws.net
 0.0.0.0 whattrainisitnow.nonprod.webservices.mozgcp.net
 0.0.0.0 whattrainisitnow.prod.webservices.mozgcp.net

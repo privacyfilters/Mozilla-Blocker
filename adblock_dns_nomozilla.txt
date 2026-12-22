@@ -4,10 +4,10 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns_nomozilla.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 19 December 2026 23:04:39 UTC
-! Version: 5.0.21
+! Last modified: 22 December 2026 18:02:00 UTC
+! Version: 5.0.24
 ! Syntax: Adblock
-! Number of entries: 677
+! Number of entries: 679
 !
 !!! Global rules
 ||mozilla.com*^
@@ -147,7 +147,6 @@
 ||firefox.hl.cn^
 ||firefox.it^
 ||firefox.jp^
-||firefox.net*^
 ||firefox.pl^
 ||firefox.private.network^
 ||firefox.pt^
@@ -389,6 +388,7 @@
 ||orbit-community.org^
 ||orbit-platform.com^
 ||orbit-platform.net^
+||perf.compare^
 ||pioneer-data.com^
 ||pioneer-data.org^
 ||pioneer-studies.org^
@@ -459,6 +459,7 @@
 ||webthingsplatform.org^
 ||xn--08jp3vya2q.jp^
 !!! Mozilla Innovation projects
+||0din.ai^
 ||anonym.ai^
 ||anonym.co^
 ||anonym.com^
@@ -591,6 +592,7 @@
 ||firefox.com.hk^
 ||firefox.com.tw^
 ||firefox.com.vn^
+||firefox.net.ru^
 ||foxkeh.com^
 ||foxkeh.jp^
 ||geckozone.org^

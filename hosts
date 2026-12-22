@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 19 December 2026 23:04:39 UTC
-# Version: 5.0.21
+# Last modified: 22 December 2026 18:02:00 UTC
+# Version: 5.0.24
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21822
+# Number of entries: 21818
 #
 # DoH canary domain(allowed)
 #0.0.0.0 use-application-dns.net
@@ -51,12 +51,7 @@
 #0.0.0.0 download-installer.cdn.mozilla.net
 #0.0.0.0 download.mozilla.org
 # # Global rules
-0.0.0.0 mozilla.com
-0.0.0.0 mozilla.org
-0.0.0.0 mozilla.net
 0.0.0.0 mozilla.ai
-0.0.0.0 firefox.com
-0.0.0.0 thunderbird.net
 0.0.0.0 mozilla.com.edgesuite.net
 0.0.0.0 firefox-enterprise.com
 0.0.0.0 mozilla-vpn.com
@@ -5673,7 +5668,6 @@
 0.0.0.0 firefox.it
 0.0.0.0 firefox.jp
 0.0.0.0 firefox.mozilla.com
-0.0.0.0 firefox.net
 0.0.0.0 firefox.pl
 0.0.0.0 firefox.private.network
 0.0.0.0 firefox.pt
@@ -8596,6 +8590,7 @@
 0.0.0.0 perf-metrics.mozilla.org
 0.0.0.0 perf-ops.mozilla.org
 0.0.0.0 perf-telemetry.mozilla.org
+0.0.0.0 perf.compare
 0.0.0.0 perf.mozilla.org
 0.0.0.0 perfherder.mozilla.org
 0.0.0.0 perfherder.telemetry.mozilla.org
@@ -20922,6 +20917,7 @@
 0.0.0.0 www.sentry.prod.mozaws.net
 0.0.0.0 www.sentry.stage.mozaws.net
 # # Mozilla Innovation projects & AI subsidiaries
+0.0.0.0 0din.ai
 0.0.0.0 1backendi.future.mozilla.org
 0.0.0.0 accounts-stage.tb.pro
 0.0.0.0 accounts-stage3.tb.pro

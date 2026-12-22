@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/dnsmasq.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 19 December 2026 23:04:39 UTC
-# Version: 5.0.21
+# Last modified: 22 December 2026 18:02:00 UTC
+# Version: 5.0.24
 # Syntax: DNSMasq
-# Number of entries: 720
+# Number of entries: 716
 #
 # # Mozilla Addons
 server=/addons.mozilla.org/
@@ -49,12 +49,7 @@ server=/wiki.mozilla.org/
 server=/download-installer.cdn.mozilla.net/
 server=/download.mozilla.org/
 #!! Global rules
-local=/mozilla.com/
-local=/mozilla.org/
-local=/mozilla.net/
 local=/mozilla.ai/
-local=/firefox.com/
-local=/thunderbird.net/
 local=/mozilla.com.edgesuite.net/
 local=/firefox-enterprise.com/
 local=/mozilla-vpn.com/
@@ -146,7 +141,6 @@ local=/firefox.fr/
 local=/firefox.hl.cn/
 local=/firefox.it/
 local=/firefox.jp/
-local=/firefox.net/
 local=/firefox.pl/
 local=/firefox.private.network/
 local=/firefox.pt/
@@ -388,6 +382,7 @@ local=/orbit-community.com/
 local=/orbit-community.org/
 local=/orbit-platform.com/
 local=/orbit-platform.net/
+local=/perf.compare/
 local=/pioneer-data.com/
 local=/pioneer-data.org/
 local=/pioneer-studies.org/
@@ -728,6 +723,7 @@ local=/typeform.com/
 # Fathom - analytics (Mozilla privacy notice)
 local=/usefathom.com/
 # # Mozilla Innovation projects
+local=/0din.ai/
 local=/anonym.ai/
 local=/anonym.co/
 local=/anonym.com/

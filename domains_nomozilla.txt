@@ -4,18 +4,13 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/domains_nomozilla.txt
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 19 December 2026 23:04:39 UTC
-# Version: 5.0.21
+# Last modified: 22 December 2026 18:02:00 UTC
+# Version: 5.0.24
 # Syntax: domains (including possible subdomains)
-# Number of entries: 21856
+# Number of entries: 21852
 #
 # # Global rules
-mozilla.com
-mozilla.org
-mozilla.net
 mozilla.ai
-firefox.com
-thunderbird.net
 mozilla.com.edgesuite.net
 firefox-enterprise.com
 mozilla-vpn.com
@@ -5671,7 +5666,6 @@ firefox.hl.cn
 firefox.it
 firefox.jp
 firefox.mozilla.com
-firefox.net
 firefox.pl
 firefox.private.network
 firefox.pt
@@ -8594,6 +8588,7 @@ perf-events.mozilla.org
 perf-metrics.mozilla.org
 perf-ops.mozilla.org
 perf-telemetry.mozilla.org
+perf.compare
 perf.mozilla.org
 perfherder.mozilla.org
 perfherder.telemetry.mozilla.org
@@ -20920,6 +20915,7 @@ www.googletagservices.com
 www.sentry.prod.mozaws.net
 www.sentry.stage.mozaws.net
 # # Mozilla Innovation projects & AI subsidiaries
+0din.ai
 1backendi.future.mozilla.org
 accounts-stage.tb.pro
 accounts-stage3.tb.pro

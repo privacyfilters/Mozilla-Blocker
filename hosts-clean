@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts-clean
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 22 December 2026 18:02:00 UTC
-# Version: 5.0.24
+# Last modified: 23 December 2026 23:02:33 UTC
+# Version: 5.0.26
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21818
+# Number of entries: 21838
 #
 # # All addon endpoints, download & account urls (blocked in nomozilla)
 #0.0.0.0 addons.mozilla.org
@@ -13470,6 +13470,7 @@
 0.0.0.0 admin.dev.bouncer.nonprod.webservices.mozgcp.net
 0.0.0.0 admin.fxa.prod.webservices.mozgcp.net
 0.0.0.0 admin.mozgcp.net
+0.0.0.0 admin.stage.balrog.nonprod.webservices.mozgcp.net
 0.0.0.0 admin.stage.bouncer.nonprod.webservices.mozgcp.net
 0.0.0.0 admin3.mozgcp.net
 0.0.0.0 adminc.stage.fxa.nonprod.webservices.mozgcp.net
@@ -13488,6 +13489,7 @@
 0.0.0.0 adse.webservices.mozgcp.net
 0.0.0.0 adtransparency-prod.prod.mozaws.net
 0.0.0.0 aet.prod.mozgcp.net
+0.0.0.0 affiliates.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 affiliates.mozgcp.net
 0.0.0.0 affiliatesa.cloudops.mozgcp.net
 0.0.0.0 affiliatesa.webservices.mozgcp.net
@@ -14568,6 +14570,7 @@
 0.0.0.0 crash-stats.stage.mozaws.net
 0.0.0.0 crash-statsa.zlb.phx.mozilla.net
 0.0.0.0 crawler.mozgcp.net
+0.0.0.0 crawlerc.mozgcp.net
 0.0.0.0 crde06ctknh77dlmof0fmi208booagt3.mozilla.net
 0.0.0.0 creddauk6v29crcsv8ris54cdpa2v4kh.mozilla.net
 0.0.0.0 cs.mozgcp.net
@@ -14760,6 +14763,7 @@
 0.0.0.0 dev.dap.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.den.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.elmo.nonprod.cloudops.mozgcp.net
+0.0.0.0 dev.entitlements-platform.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.events.fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 dev.experimenter.nonprod.dataops.mozgcp.net
 0.0.0.0 dev.firefoxprofiler.nonprod.cloudops.mozgcp.net
@@ -15798,6 +15802,7 @@
 0.0.0.0 hekaw.shared.ap-northeast-1.stage.mozaws.net
 0.0.0.0 hektor.ddnskist-2.prod.mozaws.net
 0.0.0.0 hel1-188-117-24-125e.ext.nebulacage.mozaws.net
+0.0.0.0 hello-streamlit-2.data-apps-poc.sandbox.nonprod.dataops.mozgcp.net
 0.0.0.0 help.mozgcp.net
 0.0.0.0 hesbr93gnuktb6ta1n3dke97dsclg028.mozilla.net
 0.0.0.0 hf0q3dtn76vmk23vbodmj52pci2ndoaa.mozilla.net
@@ -16335,6 +16340,7 @@
 0.0.0.0 lighting-nat.fw1.untrust.ber3.mozilla.net
 0.0.0.0 lighting-nat.fw1.untrust.lon2.mozilla.net
 0.0.0.0 linuxfirefoxcom-stage.data-static-websites.nonprod.webservices.mozgcp.net
+0.0.0.0 litellm-gateway-dev.llm-proxy.nonprod.dataservices.mozgcp.net
 0.0.0.0 litellm-gateway-prod.llm-proxy.prod.dataservices.mozgcp.net
 0.0.0.0 litellm-gateway-stage.llm-proxy.nonprod.dataservices.mozgcp.net
 0.0.0.0 live-samples.mdn.mozilla.net
@@ -16567,6 +16573,7 @@
 0.0.0.0 mlops-inference.nonprod.sandbox.mozgcp.net
 0.0.0.0 mlops.mozgcp.net
 0.0.0.0 mlpa-dev.llm-proxy.nonprod.dataservices.mozgcp.net
+0.0.0.0 mlpa-gateway-dev.llm-proxy.nonprod.dataservices.mozgcp.net
 0.0.0.0 mlpa-gateway-prod.llm-proxy.prod.dataservices.mozgcp.net
 0.0.0.0 mlpa-stage.llm-proxy.nonprod.dataservices.mozgcp.net
 0.0.0.0 mlrcmhcf89ppu58f48fufsq4g2l25otq.mozilla.net
@@ -16906,6 +16913,7 @@
 0.0.0.0 omcu3vfrnpl5sacmffb7h1o9vvc4i9oa.mozilla.net
 0.0.0.0 omdaofnfejib9ietejraheop48mqfstc.mozilla.net
 0.0.0.0 omxen.dev.mozaws.net
+0.0.0.0 onboarding-api.stage.ads.nonprod.webservices.mozgcp.net
 0.0.0.0 onfk1dnq8lq1tmn2ui4crefp739ir0ha.mozilla.net
 0.0.0.0 onsp72ffrmqqcqqkdvtrscmhjlg1sm2d.mozilla.net
 0.0.0.0 oo072hakja0ijnjjsrdhrh8e2g5ldr86.mozilla.net
@@ -17299,6 +17307,7 @@
 0.0.0.0 prod.remote-settings.prod.webservices.mozgcp.net
 0.0.0.0 prod.rockproxy.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 prod.scanner.0din.prod.webservices.mozgcp.net
+0.0.0.0 prod.schema-catalog.tabs.prod.webservices.mozgcp.net
 0.0.0.0 prod.send.prod.cloudops.mozgcp.net
 0.0.0.0 prod.sentry.prod.cloudops.mozgcp.net
 0.0.0.0 prod.shavar.prod.cloudops.mozgcp.net
@@ -17313,6 +17322,7 @@
 0.0.0.0 prod.taar.prod.dataops.mozgcp.net
 0.0.0.0 prod.tabs-api.tabs.prod.webservices.mozgcp.net
 0.0.0.0 prod.tabs-control-panel.tabs.prod.webservices.mozgcp.net
+0.0.0.0 prod.tabs-docs.tabs.prod.webservices.mozgcp.net
 0.0.0.0 prod.tabs-marketing.tabs.prod.webservices.mozgcp.net
 0.0.0.0 prod.telemetry-airflow.prod.dataservices.mozgcp.net
 0.0.0.0 prod.testapp3.prod.webservices.mozgcp.net
@@ -17325,6 +17335,7 @@
 0.0.0.0 prod.trustwerty.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 prod.users.fakespot.prod.webservices.mozgcp.net
 0.0.0.0 prod.vpn-network-benchmark.prod.webservices.mozgcp.net
+0.0.0.0 prod.vpn.prod.webservices.mozgcp.net
 0.0.0.0 prod.webextstoragesync.prod.cloudops.mozgcp.net
 0.0.0.0 prod.webservices.mozgcp.net
 0.0.0.0 prod.websre.mozgcp.net
@@ -17928,6 +17939,7 @@
 0.0.0.0 ssgtm-fx-prv-dev.orchestrator.nonprod.webservices.mozgcp.net
 0.0.0.0 ssgtm-fx-prv-prod.orchestrator.prod.webservices.mozgcp.net
 0.0.0.0 ssgtm-fx-prv-stage.orchestrator.nonprod.webservices.mozgcp.net
+0.0.0.0 ssgtm-moz-prv-dev.orchestrator.nonprod.webservices.mozgcp.net
 0.0.0.0 ssgtm-moz-prv-prod.orchestrator.prod.webservices.mozgcp.net
 0.0.0.0 ssgtm-moz-prv-stage.orchestrator.nonprod.webservices.mozgcp.net
 0.0.0.0 ssgtm-mozilla-dev.orchestrator.nonprod.webservices.mozgcp.net
@@ -17997,6 +18009,7 @@
 0.0.0.0 stage.content-feed-service.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.content-signature-chains.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.crlite.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.ctf.0din.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.ctms.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.dap.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.data-privacy-mapping.nonprod.dataservices.mozgcp.net
@@ -18060,6 +18073,7 @@
 0.0.0.0 stage.moz-language-portal.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mozaggregator.nonprod.dataops.mozgcp.net
 0.0.0.0 stage.mozaws.net
+0.0.0.0 stage.mozgcp.net
 0.0.0.0 stage.mozsoc-accts.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mozsoc-router.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.mozsocial.nonprod.webservices.mozgcp.net
@@ -18109,6 +18123,7 @@
 0.0.0.0 stage.taar.nonprod.dataops.mozgcp.net
 0.0.0.0 stage.tabs-api.tabs.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.tabs-control-panel.tabs.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.tabs-docs.tabs.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.tabs-marketing.tabs.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.taskcluster.nonprod.cloudops.mozgcp.net
 0.0.0.0 stage.taskcluster.nonprod.webservices.mozgcp.net
@@ -18347,6 +18362,7 @@
 0.0.0.0 telemetry.mozilla.net
 0.0.0.0 telemetry.stage.mozaws.net
 0.0.0.0 telescope.nonprod.webservices.mozgcp.net
+0.0.0.0 telescope.prod.webservices.mozgcp.net
 0.0.0.0 telescope.stage.remote-settings.nonprod.webservices.mozgcp.net
 0.0.0.0 test-gclb-dev.bespoke.nonprod.dataops.mozgcp.net
 0.0.0.0 test-gclb-devs.bespoke.nonprod.dataops.mozgcp.net
@@ -18585,6 +18601,7 @@
 0.0.0.0 updates.push.dev.fx-enterprise.nonprod.webservices.mozgcp.net
 0.0.0.0 updates.push.ent-dev.autopush.nonprod.webservices.mozgcp.net
 0.0.0.0 updates.push.prod.autopush.prod.webservices.mozgcp.net
+0.0.0.0 updates.push.prod.fx-enterprise.prod.webservices.mozgcp.net
 0.0.0.0 updates.push.stage.autopush.nonprod.webservices.mozgcp.net
 0.0.0.0 updates.push.stage.fx-enterprise.nonprod.webservices.mozgcp.net
 0.0.0.0 updates.stage.mdn.nonprod.webservices.mozgcp.net
@@ -18824,6 +18841,7 @@
 0.0.0.0 waf-origin.communitytc.taskcluster.prod.cloudops.mozgcp.net
 0.0.0.0 waf-origin.firefoxcitc.taskcluster.prod.cloudops.mozgcp.net
 0.0.0.0 waf-origin.stage.taskcluster.nonprod.cloudops.mozgcp.net
+0.0.0.0 waf-origin.stage.taskcluster.nonprod.webservices.mozgcp.net
 0.0.0.0 watchdogproxy-default.prod.mozaws.net
 0.0.0.0 watchdogproxy-defaulti.prod.mozaws.net
 0.0.0.0 webcompat.nonprod.webservices.mozgcp.net
@@ -18886,9 +18904,11 @@
 0.0.0.0 ws-sub.communitytc.taskcluster.prod.cloudops.mozgcp.net
 0.0.0.0 ws-sub.firefoxcitc.taskcluster.prod.cloudops.mozgcp.net
 0.0.0.0 ws-sub.stage.taskcluster.nonprod.cloudops.mozgcp.net
+0.0.0.0 ws-sub.stage.taskcluster.nonprod.webservices.mozgcp.net
 0.0.0.0 ws.dev.0din.nonprod.webservices.mozgcp.net
 0.0.0.0 ws.stage.0din.nonprod.webservices.mozgcp.net
 0.0.0.0 wstunnel.communitytc.taskcluster.prod.webservices.mozgcp.net
+0.0.0.0 wstunnel.prod.taskcluster.prod.webservices.mozgcp.net
 0.0.0.0 www-bugzilla-org.glb.mozilla.net
 0.0.0.0 www-bugzilla-orgo.dynect.mozilla.net
 0.0.0.0 www-mozilla-com.glb.mozilla.net

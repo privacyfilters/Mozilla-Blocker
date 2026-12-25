@@ -4,10 +4,10 @@
 # Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/hosts
 # License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 # Expires: 1 day
-# Last modified: 23 December 2026 23:02:33 UTC
-# Version: 5.0.26
+# Last modified: 25 December 2026 06:06:18 UTC
+# Version: 5.0.27
 # Syntax: hosts (including possible subdomains)
-# Number of entries: 21838
+# Number of entries: 21842
 #
 # DoH canary domain(allowed)
 #0.0.0.0 use-application-dns.net
@@ -16878,6 +16878,7 @@
 0.0.0.0 oh8644fkdu42kgqag9f1amgtabgu0g8q.mozilla.net
 0.0.0.0 ohttp-fakespot.nonprod.webservices.mozgcp.net
 0.0.0.0 ohttp-gateway-mc.prod.merino.prod.webservices.mozgcp.net
+0.0.0.0 ohttp-gateway-stage.merino.nonprod.webservices.mozgcp.net
 0.0.0.0 ohttp-gateway.nonprod.webservices.mozgcp.net
 0.0.0.0 ohttp-gateway.prod.webservices.mozgcp.net
 0.0.0.0 ohttp.eu-west-1.prod.mozgcp.net
@@ -18023,6 +18024,7 @@
 0.0.0.0 stage.domains.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.eliot.nonprod.dataservices.mozgcp.net
 0.0.0.0 stage.elk.nonprod.webservices.mozgcp.net
+0.0.0.0 stage.entitlements-platform.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.etherpad.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.eu.bedrock.nonprod.webservices.mozgcp.net
 0.0.0.0 stage.eu.springfield.nonprod.webservices.mozgcp.net
@@ -18236,6 +18238,7 @@
 0.0.0.0 statusupdatesg.dev.mozaws.net
 0.0.0.0 stmo.nonprod.dataops.mozgcp.net
 0.0.0.0 stmo.prod.dataops.mozgcp.net
+0.0.0.0 storefront.stage.domains.nonprod.webservices.mozgcp.net
 0.0.0.0 storybook.testpilot.dev.mozaws.net
 0.0.0.0 stt1qrepe0oord8mb314l2m0upie5an4.mozilla.net
 0.0.0.0 stubattribution-cdn-cf.prod.mozaws.net
@@ -18908,6 +18911,7 @@
 0.0.0.0 ws-sub.stage.taskcluster.nonprod.cloudops.mozgcp.net
 0.0.0.0 ws-sub.stage.taskcluster.nonprod.webservices.mozgcp.net
 0.0.0.0 ws.dev.0din.nonprod.webservices.mozgcp.net
+0.0.0.0 ws.dev.scanner.0din.nonprod.webservices.mozgcp.net
 0.0.0.0 ws.stage.0din.nonprod.webservices.mozgcp.net
 0.0.0.0 wstunnel.communitytc.taskcluster.prod.webservices.mozgcp.net
 0.0.0.0 wstunnel.prod.taskcluster.prod.webservices.mozgcp.net

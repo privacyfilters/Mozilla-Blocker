@@ -4,8 +4,8 @@
 ! Source: https://codeberg.org/privacyfilters/Mozilla-Blocker/raw/branch/main/adblock_dns.txt
 ! License: https://codeberg.org/privacyfilters/Mozilla-Blocker/src/branch/main/LICENSE
 ! Expires: 1 day
-! Last modified: 23 December 2026 23:02:32 UTC
-! Version: 5.0.26
+! Last modified: 25 December 2026 06:06:18 UTC
+! Version: 5.0.27
 ! Syntax: Adblock
 ! Number of entries: 721
 !
